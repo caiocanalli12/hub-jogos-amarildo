@@ -16,6 +16,10 @@ export interface ResultOverlayProps {
   /** Troca o título padrão, se o jogo precisar. */
   tituloPersonalizado?: ReactNode;
   aoJogarDeNovo: () => void;
+  /** Texto do botão principal (padrão: "Jogar de novo"). */
+  textoJogarDeNovo?: string;
+  /** Texto do segundo botão (padrão: "Voltar ao início"). */
+  textoVoltar?: string;
   /** Padrão: volta para a página inicial. */
   aoVoltarInicio?: () => void;
 }
@@ -41,7 +45,7 @@ function soltarConfete() {
 }
 
 /** Tela de fim de partida: vitória com confete, derrota gentil ou empate. */
-export function ResultOverlay({ resultado, detalhe, tituloPersonalizado, aoJogarDeNovo, aoVoltarInicio }: ResultOverlayProps) {
+export function ResultOverlay({ resultado, detalhe, tituloPersonalizado, aoJogarDeNovo, aoVoltarInicio, textoJogarDeNovo = 'Jogar de novo', textoVoltar = 'Voltar ao início' }: ResultOverlayProps) {
   const navigate = useNavigate();
   const reduzir = useReducedMotion();
 
@@ -54,16 +58,16 @@ export function ResultOverlay({ resultado, detalhe, tituloPersonalizado, aoJogar
   return (
     <Modal
       aberto={resultado !== null}
-      largura={640}
+      largura={760}
       titulo={resultado ? (tituloPersonalizado ?? TITULOS[resultado]) : undefined}
       topo={resultado ? <Emblema resultado={resultado} /> : undefined}
       acoes={
         <>
           <BigButton variante="destaque" tamanho="grande" onClick={aoJogarDeNovo} data-autofoco>
-            Jogar de novo
+            {textoJogarDeNovo}
           </BigButton>
           <BigButton variante="primaria" tamanho="grande" onClick={voltar}>
-            Voltar ao início
+            {textoVoltar}
           </BigButton>
         </>
       }

@@ -1,0 +1,208 @@
+.jogo {
+  /* ~48px no 1366×768; cresce até 56px em telas altas. Sempre cabe sem rolagem. */
+  --cel: clamp(34px, calc((100vh - 200px) / 12), 56px);
+
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(28px, 4vw, 72px);
+}
+
+.tabuleiro {
+  flex: none;
+  padding: 10px;
+  border: var(--borda-grossa);
+  border-radius: var(--raio-g);
+  background-color: var(--creme-carta);
+  box-shadow: var(--sombra-solida);
+}
+
+.grade {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(var(--n), var(--cel));
+  grid-auto-rows: var(--cel);
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.celula {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  font-size: calc(var(--cel) * 0.56);
+  line-height: 1;
+  color: var(--marinho);
+  pointer-events: none;
+}
+
+/* ---------------- Cápsulas ---------------- */
+.capsulas {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.capsula {
+  --cor: var(--laranja);
+  --alt: calc(var(--cel) * 0.84);
+
+  position: absolute;
+  height: var(--alt);
+  width: calc(var(--cel) * (var(--passo) * var(--k) + 0.84));
+  left: calc(var(--cel) * (var(--c) + 0.5) - var(--alt) / 2);
+  top: calc(var(--cel) * (var(--l) + 0.5) - var(--alt) / 2);
+  transform-origin: calc(var(--alt) / 2) 50%;
+  rotate: var(--ang);
+  border-radius: 999px;
+  background: var(--cor);
+  border: 3px solid rgb(20 22 74 / 0.55);
+  box-sizing: border-box;
+}
+
+.achada {
+  animation: aparecer 0.4s var(--easing);
+}
+
+@keyframes aparecer {
+  0% {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Seleção em andamento: laranja. */
+.selecao {
+  --cor: var(--laranja);
+  border-color: var(--marinho);
+  opacity: 0.92;
+  transition: width 80ms linear;
+}
+
+/* Errada: balança de leve e some, sem mensagem. */
+.errada {
+  --cor: var(--laranja);
+  border-color: var(--marinho);
+  animation: errar 0.46s ease-out forwards;
+}
+
+@keyframes errar {
+  0% {
+    opacity: 0.9;
+    transform: translateY(0);
+  }
+  18% {
+    transform: translateY(-5px);
+  }
+  36% {
+    transform: translateY(5px);
+  }
+  54% {
+    transform: translateY(-3px);
+    opacity: 0.8;
+  }
+  72% {
+    transform: translateY(2px);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(0);
+  }
+}
+
+/* ---------------- Lista de palavras ---------------- */
+.painel {
+  flex: none;
+  width: clamp(300px, 24vw, 380px);
+  max-height: 100%;
+  padding: var(--esp-4) var(--esp-5);
+  border: var(--borda-grossa);
+  border-radius: var(--raio-g);
+  background-color: var(--azul-claro);
+  box-shadow: var(--sombra-solida);
+}
+
+.tema {
+  font-size: var(--texto-medio);
+  margin-bottom: var(--esp-3);
+  text-shadow: 2px 2px 0 var(--creme-carta);
+}
+
+.lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(3px, 0.8vh, 8px);
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: var(--esp-3);
+  font-weight: 900;
+  font-size: clamp(20px, 2.9vh, 24px);
+  line-height: 1.15;
+}
+
+.bolinha {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  border: 3px solid var(--marinho);
+  border-radius: 50%;
+  font-size: 15px;
+  font-weight: 900;
+  color: var(--marinho);
+}
+
+.texto {
+  position: relative;
+  transition: opacity var(--dur-lenta) var(--easing);
+}
+
+/* Riscado com animação. */
+.texto::after {
+  content: '';
+  position: absolute;
+  left: -3px;
+  right: -3px;
+  top: 52%;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--marinho);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.45s var(--easing);
+}
+
+.itemAchado .texto {
+  opacity: 0.6;
+}
+
+.itemAchado .texto::after {
+  transform: scaleX(1);
+}
+
+.progresso {
+  margin-top: var(--esp-3);
+  padding-top: var(--esp-3);
+  border-top: 3px dashed rgb(20 22 74 / 0.35);
+  font-size: var(--texto-base);
+  font-weight: 900;
+  text-align: center;
+}

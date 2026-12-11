@@ -1,0 +1,200 @@
+.jogo {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(8px, 2vh, 20px);
+}
+
+.palco {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(32px, 5vw, 96px);
+  padding: 0 var(--esp-4);
+}
+
+.desenhoCaixa {
+  flex: none;
+  align-self: stretch;
+  max-height: 100%;
+  aspect-ratio: 260 / 320;
+  padding: var(--esp-3);
+  border: var(--borda-grossa);
+  border-radius: var(--raio-xg);
+  background-color: var(--creme-carta);
+  box-shadow: var(--sombra-solida);
+}
+
+.desenho {
+  width: 100%;
+  height: 100%;
+}
+
+/* ---------------- Palavra ---------------- */
+.palavra {
+  --lado: 64px;
+  flex: 1;
+  min-width: 0;
+  max-width: 880px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 22px 38px;
+}
+
+.tam_g {
+  --lado: clamp(52px, 8.4vh, 72px);
+}
+.tam_m {
+  --lado: clamp(44px, 7vh, 58px);
+}
+.tam_p {
+  --lado: clamp(38px, 5.8vh, 48px);
+}
+
+.grupo {
+  display: flex;
+  gap: calc(var(--lado) * 0.14);
+}
+
+.casa {
+  width: var(--lado);
+  height: calc(var(--lado) * 1.22);
+  display: grid;
+  place-items: center;
+  border-bottom: 7px solid var(--marinho);
+  border-radius: 6px 6px 0 0;
+  background: rgb(255 253 248 / 0.55);
+  font-weight: 900;
+  font-size: calc(var(--lado) * 0.78);
+  line-height: 1;
+  color: var(--azul-royal);
+}
+
+.revelada {
+  background: var(--creme-carta);
+  border-bottom-color: var(--azul-royal);
+  animation: surgir 0.35s var(--easing-mola);
+}
+
+/* Quando perde, mostra as letras que faltaram, com calma. */
+.faltou {
+  background: var(--creme-carta);
+  border-bottom-color: var(--laranja-escuro);
+  color: var(--laranja-escuro);
+  animation: surgir 0.35s var(--easing);
+}
+
+@keyframes surgir {
+  0% {
+    transform: translateY(10px) scale(0.8);
+    opacity: 0.3;
+  }
+  100% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+.hifen {
+  width: calc(var(--lado) * 0.55);
+  height: calc(var(--lado) * 1.22);
+  display: grid;
+  place-items: center;
+  font-weight: 900;
+  font-size: calc(var(--lado) * 0.9);
+  line-height: 1;
+  color: var(--marinho);
+}
+
+.palavraFinal {
+  display: block;
+  font-family: var(--fonte-titulo);
+  font-size: var(--texto-xl);
+  color: var(--laranja-escuro);
+  letter-spacing: 0.04em;
+}
+
+/* ---------------- Teclado ---------------- */
+.teclado {
+  flex: none;
+  display: grid;
+  grid-template-columns: repeat(13, minmax(56px, 1fr));
+  gap: 8px;
+  max-width: 1160px;
+  width: 100%;
+  margin: 0 auto;
+  padding-bottom: 6px;
+}
+
+.tecla {
+  position: relative;
+  min-height: 56px;
+  height: clamp(56px, 7.4vh, 68px);
+  border: var(--borda);
+  border-radius: var(--raio-m);
+  background: var(--creme-carta);
+  color: var(--marinho);
+  font-family: var(--fonte-texto);
+  font-weight: 900;
+  font-size: 28px;
+  cursor: pointer;
+  box-shadow: var(--sombra-solida-p);
+  transition:
+    transform var(--dur-rapida) var(--easing),
+    box-shadow var(--dur-rapida) var(--easing),
+    background-color var(--dur-rapida) var(--easing);
+}
+
+.tecla:hover:not([aria-disabled='true']) {
+  background: var(--azul-claro);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 var(--marinho);
+}
+
+.tecla:active:not([aria-disabled='true']) {
+  transform: translateY(4px);
+  box-shadow: 0 0 0 var(--marinho);
+  transition-duration: 60ms;
+}
+
+.tecla[aria-disabled='true'] {
+  cursor: default;
+}
+
+.acerto {
+  background: var(--verde-acerto);
+  color: var(--creme-carta);
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 var(--marinho);
+}
+
+.erro {
+  background: #c9ccd8;
+  color: #5d6088;
+  border-color: #6d7094;
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 #6d7094;
+}
+
+/* Riscado nas letras erradas. */
+.erro::after {
+  content: '';
+  position: absolute;
+  left: 18%;
+  right: 18%;
+  top: 50%;
+  height: 4px;
+  border-radius: 2px;
+  background: #5d6088;
+  transform: rotate(-24deg);
+}
+
+.tecla:focus-visible {
+  outline: var(--foco);
+  outline-offset: 3px;
+}
