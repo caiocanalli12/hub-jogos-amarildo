@@ -68,3 +68,7 @@
   flex-direction: column;
   padding: var(--esp-5);
 }
+
+.compacta {
+  padding: var(--esp-2);
+}

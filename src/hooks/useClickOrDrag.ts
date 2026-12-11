@@ -80,6 +80,12 @@ export interface OpcoesClickOrDrag {
   aoMover: (origem: string, destino: string) => void;
   /** Jogada inválida: mostre uma mensagem calma. A origem dá uma balançada sozinha. */
   aoInvalido?: (origem: string, destino: string) => void;
+  /**
+   * Opcional: decide o destino ao SOLTAR pela posição da própria peça (ex.: quebra-cabeça,
+   * "soltou a até 30px do lugar certo"). Recebe o retângulo da peça na tela. Devolva o id do
+   * destino ou null para usar o destino que estiver embaixo do ponteiro.
+   */
+  destinoAoSoltar?: (origem: string, retanguloDaPeca: DOMRect) => string | null;
   /** Bloqueia tudo (ex.: vez do Caio). */
   desativado?: boolean;
   limiar?: number;
@@ -212,7 +218,7 @@ export function useClickOrDrag(opcoes: OpcoesClickOrDrag) {
       const embaixo = document
         .elementsFromPoint(e.clientX, e.clientY)
         .find((el) => !p.el.contains(el) && el.closest('[data-destino]'));
-      const destino = destinoDoElemento(embaixo ?? null);
+      const destino = opcoesRef.current.destinoAoSoltar?.(p.id, p.el.getBoundingClientRect()) ?? destinoDoElemento(embaixo ?? null);
       const d = resolverSoltura(p.id, destino, regras(), destinoDoElemento(p.el));
 
       cliqueTratado.current = true;
