@@ -1,0 +1,166 @@
+.pagina {
+  min-height: 100vh;
+  padding-bottom: clamp(16px, 3vh, 48px);
+}
+
+/* ---------------- Faixa do topo ---------------- */
+.faixa {
+  --altura-faixa: clamp(236px, 33vh, 400px);
+  --onda: 28px;
+
+  position: relative;
+  z-index: 2;
+  background-color: var(--azul-royal);
+  /* listras verticais bem suaves de toldo + ruído */
+  background-image:
+    var(--ruido-claro),
+    repeating-linear-gradient(90deg, rgb(255 255 255 / 0) 0 56px, rgb(255 255 255 / 0.045) 56px 112px);
+  background-blend-mode: soft-light, normal;
+}
+
+.faixaConteudo {
+  position: relative;
+  height: var(--altura-faixa);
+  max-width: 1720px;
+  margin: 0 auto;
+  padding: 0 clamp(32px, 5vw, 96px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--esp-6);
+}
+
+/* Costura pontilhada logo acima das ondinhas. */
+.faixaConteudo::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 10px;
+  border-bottom: 3px dashed rgb(247 241 227 / 0.35);
+  pointer-events: none;
+}
+
+/* Recorte de toldo retrô: semicírculos pendurados com contorno marinho. */
+.toldo {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  height: calc(var(--onda) + 4px);
+  background:
+    radial-gradient(
+        circle at var(--onda) 0,
+        var(--azul-royal) calc(var(--onda) - 4px),
+        var(--marinho) calc(var(--onda) - 4px) calc(var(--onda) - 0.5px),
+        transparent var(--onda)
+      )
+      0 0 / calc(var(--onda) * 2) calc(var(--onda) + 4px) repeat-x;
+  filter: drop-shadow(0 5px 0 rgb(20 22 74 / 0.12));
+}
+
+/* ---------------- Título ---------------- */
+.titulo {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.06em;
+  font-family: var(--fonte-titulo);
+  font-size: var(--titulo-hub);
+  line-height: 1;
+  color: var(--creme);
+  text-shadow: 5px 5px 0 var(--laranja);
+  letter-spacing: 0.02em;
+  padding-bottom: 14px;
+}
+
+.linha {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0.28em;
+  white-space: nowrap;
+}
+
+.linha1 {
+  font-size: 0.82em;
+}
+
+.linha2 {
+  font-size: 1.32em;
+  text-shadow:
+    6px 6px 0 var(--laranja),
+    7px 7px 0 var(--marinho);
+}
+
+.palavra {
+  display: inline-block;
+}
+
+/* ---------------- Amarildo ---------------- */
+.amarildoCaixa {
+  align-self: flex-end;
+  height: calc(var(--altura-faixa) - 8px);
+  overflow: hidden; /* esconde enquanto ele "sobe" da borda */
+  flex: none;
+  margin-right: clamp(0px, 3vw, 64px);
+  display: flex;
+  align-items: flex-end;
+}
+
+.amarildoSobe {
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+}
+
+.amarildo {
+  height: 100%;
+  width: auto;
+  max-width: none;
+  transform-origin: 50% 100%;
+  user-select: none;
+  filter: drop-shadow(6px 0 0 rgb(20 22 74 / 0.25));
+}
+
+/* ---------------- Jogos ---------------- */
+.jogos {
+  position: relative;
+  z-index: 1;
+  max-width: 1720px;
+  margin: 0 auto;
+  padding: calc(28px + clamp(16px, 2.6vh, 40px)) clamp(32px, 4vw, 80px) 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  column-gap: clamp(28px, 3vw, 64px);
+  row-gap: clamp(20px, 3vh, 40px);
+}
+
+.grupo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--esp-3);
+}
+
+.rotulo {
+  align-self: flex-start;
+  font-family: var(--fonte-texto);
+  font-weight: 900;
+  font-size: 20px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--marinho);
+  padding: 2px 16px;
+  border: var(--borda);
+  border-radius: var(--raio-pilula);
+  background: var(--creme-carta);
+  box-shadow: 3px 3px 0 var(--laranja);
+}
+
+.lista {
+  display: flex;
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+}

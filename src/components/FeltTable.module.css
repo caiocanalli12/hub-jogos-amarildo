@@ -1,0 +1,70 @@
+/* Borda acolchoada: anel marinho com brilho e "costura". */
+.borda {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  padding: 16px;
+  border-radius: 44px;
+  background:
+    radial-gradient(120% 140% at 50% 0%, #2c2f7a 0%, var(--marinho) 60%),
+    var(--marinho);
+  box-shadow:
+    inset 0 2px 0 rgb(255 255 255 / 0.18),
+    inset 0 -4px 0 rgb(0 0 0 / 0.35),
+    0 8px 0 rgb(20 22 74 / 0.35),
+    var(--sombra-elevada);
+}
+
+/* Costura pontilhada do acolchoado. */
+.borda::before {
+  content: '';
+  position: absolute;
+  inset: 7px;
+  border-radius: 38px;
+  border: 2px dashed rgb(192 214 250 / 0.35);
+  pointer-events: none;
+}
+
+.feltro {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  border-radius: 30px;
+  overflow: hidden;
+  background-color: var(--azul-feltro);
+  box-shadow:
+    inset 0 0 0 3px var(--feltro-escuro),
+    inset 0 6px 14px rgb(0 0 0 / 0.35);
+}
+
+/* Textura de ruído do feltro. */
+.feltro::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: var(--ruido);
+  opacity: 0.22;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+
+/* Vinheta suave nas bordas. */
+.feltro::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, transparent 55%, rgb(10 30 60 / 0.38) 100%);
+  pointer-events: none;
+}
+
+.conteudo {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  padding: var(--esp-5);
+}

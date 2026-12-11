@@ -1,0 +1,32 @@
+.centro {
+  flex: 1;
+  display: grid;
+  place-items: center;
+}
+
+.painel {
+  width: min(640px, 90%);
+  padding: var(--esp-6) var(--esp-7) var(--esp-7);
+  border: var(--borda-grossa);
+  border-radius: var(--raio-xg);
+  background-color: var(--azul-claro);
+  box-shadow: var(--sombra-solida-g);
+  text-align: center;
+}
+
+.arte {
+  height: clamp(160px, 30vh, 280px);
+  margin-bottom: var(--esp-4);
+}
+
+.titulo {
+  font-size: var(--titulo-tela);
+  color: var(--azul-royal);
+  text-shadow: 3px 3px 0 var(--creme-carta);
+}
+
+.texto {
+  margin-top: var(--esp-3);
+  font-size: var(--texto-grande);
+  font-weight: 900;
+}

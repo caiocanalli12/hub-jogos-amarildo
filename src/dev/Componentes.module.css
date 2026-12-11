@@ -1,0 +1,124 @@
+.pagina {
+  max-width: 1840px;
+  margin: 0 auto;
+  padding: var(--esp-6) var(--esp-7) var(--esp-8);
+}
+
+.topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--esp-6);
+}
+
+.titulo {
+  font-size: var(--titulo-tela);
+  text-shadow: var(--sombra-texto-laranja);
+}
+
+.voltar {
+  font-weight: 900;
+  text-decoration: underline;
+  color: var(--azul-royal);
+}
+
+.secao {
+  margin-bottom: var(--esp-7);
+  padding: var(--esp-5);
+  border: var(--borda);
+  border-radius: var(--raio-g);
+  background: rgb(255 253 248 / 0.6);
+}
+
+.tituloSecao {
+  font-size: var(--texto-grande);
+  margin-bottom: var(--esp-4);
+}
+
+.linha {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--esp-5);
+  margin-bottom: var(--esp-4);
+}
+
+.linhaBase {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--esp-5);
+  padding-top: var(--esp-4);
+}
+
+.coluna {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--esp-4);
+}
+
+.coluna:first-child {
+  align-items: stretch;
+}
+
+.fileira {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 16px;
+  margin-bottom: var(--esp-3);
+}
+
+.dica {
+  font-size: var(--texto-pequeno);
+}
+
+.mesaDemo {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.demoArraste {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+  padding: 0 var(--esp-5);
+}
+
+.textoFeltro {
+  margin: auto;
+  color: var(--creme-carta);
+  font-size: var(--texto-grande);
+  font-weight: 900;
+}
+
+.moldura {
+  height: 520px;
+  border: var(--borda);
+  border-radius: var(--raio-m);
+  overflow: hidden;
+}
+
+.moldura > * {
+  height: 100% !important;
+}
+
+.grade {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: var(--esp-4);
+}
+
+.ilustra {
+  margin: 0;
+  padding: var(--esp-3);
+  border: var(--borda);
+  border-radius: var(--raio-m);
+  background: var(--azul-claro);
+  text-align: center;
+  font-weight: 900;
+}

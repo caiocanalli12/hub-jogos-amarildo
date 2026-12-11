@@ -1,0 +1,104 @@
+.item {
+  list-style: none;
+}
+
+.cartao {
+  --larg: clamp(220px, 15vw, 290px);
+
+  display: flex;
+  flex-direction: column;
+  width: var(--larg);
+  height: calc(var(--larg) * 0.75);
+  border: var(--borda-grossa);
+  border-radius: var(--raio-g);
+  background-color: var(--azul-claro);
+  background-image: var(--ruido-claro);
+  background-blend-mode: soft-light;
+  box-shadow: var(--sombra-solida);
+  overflow: hidden;
+  cursor: pointer;
+  transform: translateY(0);
+  transition:
+    transform var(--dur-media) var(--easing),
+    box-shadow var(--dur-media) var(--easing);
+}
+
+.cartao:hover,
+.cartao:focus-visible {
+  transform: translateY(-6px);
+  box-shadow:
+    0 12px 0 var(--marinho),
+    0 22px 30px rgb(20 22 74 / 0.28);
+}
+
+.cartao:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 var(--marinho);
+  transition-duration: 80ms;
+}
+
+.cartao:focus-visible {
+  outline: var(--foco);
+  outline-offset: 5px;
+  border-radius: var(--raio-g);
+}
+
+.arte {
+  flex: 1;
+  min-height: 0;
+  display: block;
+  padding: 8px 10px 0;
+}
+
+.arteInterna {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform-origin: 50% 80%;
+}
+
+.cartao:hover .arteInterna,
+.cartao:focus-visible .arteInterna {
+  animation: balancada 0.6s var(--easing);
+}
+
+@keyframes balancada {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  25% {
+    transform: rotate(-3deg) scale(1.04);
+  }
+  55% {
+    transform: rotate(2.5deg) scale(1.04);
+  }
+  80% {
+    transform: rotate(-1deg) scale(1.02);
+  }
+  100% {
+    transform: rotate(0deg) scale(1.02);
+  }
+}
+
+.nome {
+  flex: none;
+  display: block;
+  padding: 8px 12px 10px;
+  background: var(--creme-carta);
+  border-top: var(--borda);
+  font-weight: 900;
+  font-size: clamp(20px, 1.45vw, 26px);
+  line-height: 1.15;
+  text-align: center;
+  color: var(--marinho);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: background-color var(--dur-media) var(--easing);
+}
+
+.cartao:hover .nome,
+.cartao:focus-visible .nome {
+  background: var(--laranja);
+  color: var(--marinho);
+}

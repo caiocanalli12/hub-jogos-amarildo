@@ -1,0 +1,121 @@
+/* ==========================================================
+   Estilos globais: reset, fundo de papel, foco visível.
+   ========================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+html {
+  min-width: 1280px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-width: 1280px;
+  min-height: 100vh;
+  font-family: var(--fonte-texto);
+  font-weight: 700;
+  font-size: var(--texto-base);
+  line-height: 1.4;
+  color: var(--marinho);
+  background-color: var(--creme);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Papel creme com ruído sutil (camada fixa por cima do fundo, sem capturar cliques). */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: var(--ruido);
+  opacity: 0.07;
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--fonte-titulo);
+  font-weight: 400;
+  line-height: 1.1;
+  margin: 0;
+  color: var(--azul-royal);
+}
+
+p {
+  margin: 0;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* Foco de teclado sempre visível em laranja. */
+:focus {
+  outline: none;
+}
+:focus-visible {
+  outline: var(--foco);
+  outline-offset: 4px;
+  border-radius: var(--raio-m);
+}
+
+::selection {
+  background: var(--laranja);
+  color: var(--marinho);
+}
+
+/* Utilitário para leitores de tela. */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Respeito a quem pede menos movimento. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

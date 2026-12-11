@@ -1,0 +1,108 @@
+.carta {
+  --altura-carta: clamp(118px, 20vh, 208px);
+  --raio-carta: calc(var(--altura-carta) * 0.055);
+
+  position: relative;
+  flex: none;
+  height: var(--altura-carta);
+  aspect-ratio: 5 / 7;
+  perspective: 900px;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+}
+
+.clicavel {
+  cursor: pointer;
+}
+
+.elevador {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--raio-carta);
+  transition: box-shadow var(--dur-media) var(--easing);
+}
+
+.giro {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+}
+
+.lado {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--raio-carta);
+  overflow: hidden;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border: 1.5px solid rgb(20 22 74 / 0.55);
+  box-shadow:
+    0 2px 0 rgb(20 22 74 / 0.18),
+    0 6px 14px rgb(20 22 74 / 0.22);
+}
+
+.frente {
+  background: var(--creme-carta);
+}
+
+.verso {
+  transform: rotateY(180deg);
+  background: var(--azul-royal);
+}
+
+.svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* Selecionada: contorno laranja + sombra maior (a elevação vem do Motion). */
+.selecionada .elevador {
+  box-shadow:
+    0 0 0 4px var(--laranja),
+    0 0 0 7px var(--marinho),
+    0 16px 26px rgb(20 22 74 / 0.35);
+}
+
+/* Destino válido: brilho verde pulsando devagar. */
+.destacada .elevador,
+.vaga.destacada {
+  animation: brilho 1.6s ease-in-out infinite;
+}
+
+@keyframes brilho {
+  0%,
+  100% {
+    box-shadow:
+      0 0 0 4px var(--verde-acerto),
+      0 0 14px 4px rgb(30 132 73 / 0.55);
+  }
+  50% {
+    box-shadow:
+      0 0 0 4px var(--verde-acerto),
+      0 0 26px 10px rgb(30 132 73 / 0.75);
+  }
+}
+
+/* Lugar vazio para carta. */
+.vaga {
+  --altura-carta: clamp(118px, 20vh, 208px);
+  position: relative;
+  flex: none;
+  height: var(--altura-carta);
+  aspect-ratio: 5 / 7;
+  border-radius: calc(var(--altura-carta) * 0.055);
+  border: 3px dashed rgb(255 253 248 / 0.6);
+  background: rgb(20 22 74 / 0.12);
+  display: grid;
+  place-items: center;
+}
+
+.vagaTexto {
+  font-weight: 900;
+  font-size: var(--texto-pequeno);
+  color: var(--creme-carta);
+  opacity: 0.85;
+  text-align: center;
+  padding: 0 6px;
+}

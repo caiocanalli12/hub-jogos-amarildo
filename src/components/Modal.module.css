@@ -1,0 +1,68 @@
+.fundo {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  padding: var(--esp-6);
+  background: var(--veu);
+  backdrop-filter: blur(3px);
+}
+
+.caixa {
+  position: relative;
+  max-width: calc(100vw - 64px);
+  max-height: calc(100vh - 64px);
+  overflow: auto;
+  padding: var(--esp-7) var(--esp-7) var(--esp-6);
+  border: var(--borda-grossa);
+  border-radius: var(--raio-xg);
+  background-color: var(--azul-claro);
+  background-image: var(--ruido-claro);
+  background-blend-mode: soft-light;
+  box-shadow: 0 10px 0 var(--marinho), var(--sombra-elevada);
+  text-align: center;
+  color: var(--marinho);
+}
+
+/* Faixa decorativa retrô no topo da caixa. */
+.caixa::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 12px;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--azul-royal) 0 24px,
+    var(--laranja) 24px 48px
+  );
+  border-bottom: var(--borda);
+}
+
+.caixa:focus-visible {
+  outline: var(--foco);
+  outline-offset: 6px;
+}
+
+.titulo {
+  font-size: var(--texto-xl);
+  color: var(--azul-royal);
+  text-shadow: 2px 2px 0 var(--creme-carta);
+  margin-bottom: var(--esp-4);
+}
+
+.corpo {
+  font-size: var(--texto-medio);
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.acoes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--esp-4);
+  margin-top: var(--esp-6);
+}

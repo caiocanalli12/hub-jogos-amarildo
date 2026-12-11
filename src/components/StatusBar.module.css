@@ -1,0 +1,71 @@
+.barra {
+  --fundo: var(--creme-carta);
+  --texto: var(--marinho);
+
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: var(--esp-4);
+  min-height: 60px;
+  padding: 6px var(--esp-5);
+  border: var(--borda);
+  border-radius: var(--raio-g);
+  background: var(--fundo);
+  color: var(--texto);
+  box-shadow: var(--sombra-solida-p);
+  transition: background-color var(--dur-media) var(--easing);
+}
+
+.centro {
+  display: flex;
+  justify-content: center;
+  min-width: 0;
+}
+
+.mensagem {
+  display: inline-block;
+  font-weight: 900;
+  font-size: var(--texto-medio);
+  line-height: 1.2;
+  text-align: center;
+}
+
+.lado {
+  display: flex;
+  align-items: center;
+  gap: var(--esp-3);
+  font-size: var(--texto-pequeno);
+  font-weight: 800;
+  min-width: 0;
+}
+
+.ladoDireito {
+  justify-content: flex-end;
+}
+
+/* Texto sobre laranja é sempre marinho. */
+.jogador {
+  --fundo: var(--laranja);
+  --texto: var(--marinho);
+}
+
+.bot {
+  --fundo: var(--azul-royal);
+  --texto: var(--creme-carta);
+}
+
+.neutro {
+  --fundo: var(--creme-carta);
+  --texto: var(--marinho);
+}
+
+.acerto {
+  --fundo: var(--verde-acerto);
+  --texto: var(--creme-carta);
+}
+
+/* Aviso calmo para jogada inválida: nada de vermelho gritante. */
+.aviso {
+  --fundo: var(--azul-claro);
+  --texto: var(--marinho);
+}
