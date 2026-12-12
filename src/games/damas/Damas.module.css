@@ -1,0 +1,411 @@
+/* ---------------- Escolha da dificuldade ---------------- */
+.escolha {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--esp-6);
+}
+
+.pergunta {
+  margin: 0;
+  font-family: var(--fonte-titulo);
+  font-weight: 400;
+  font-size: var(--texto-xl);
+  color: var(--creme-carta);
+  text-shadow: var(--sombra-texto-marinho);
+}
+
+.opcoes {
+  display: flex;
+  gap: var(--esp-6);
+}
+
+.opcao {
+  width: 340px;
+  min-height: 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--esp-3);
+  padding: var(--esp-5);
+  border: var(--borda-grossa);
+  border-radius: var(--raio-g);
+  background: var(--azul-claro);
+  color: var(--marinho);
+  box-shadow: var(--sombra-solida-g);
+  cursor: pointer;
+  transition:
+    transform var(--dur-rapida) var(--easing),
+    box-shadow var(--dur-rapida) var(--easing);
+}
+
+.opcao:hover {
+  transform: translateY(-4px);
+  background: var(--creme-carta);
+}
+
+.opcao:active {
+  transform: translateY(6px);
+  box-shadow: 0 2px 0 var(--marinho);
+}
+
+.opcaoNome {
+  font-family: var(--fonte-titulo);
+  font-size: 44px;
+  color: var(--azul-royal);
+}
+
+.opcaoTexto {
+  font-size: var(--texto-medio);
+  font-weight: 800;
+  text-align: center;
+}
+
+/* ---------------- Layout ---------------- */
+.layout {
+  --tab: min(calc(100vh - 270px), 820px);
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: stretch;
+  gap: var(--esp-5);
+}
+
+.ladoJogadores {
+  justify-self: end;
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: var(--esp-2) 0;
+}
+
+.blocoJogador {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--esp-2);
+}
+
+.linhaRetrato {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--esp-3);
+}
+
+.balao {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  white-space: nowrap;
+  z-index: 10;
+}
+
+/* Bandejinha das peças capturadas */
+.bandeja {
+  flex: 1;
+  min-height: 96px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 6px 8px 8px;
+  border: 3px solid rgb(20 22 74 / 0.75);
+  border-radius: var(--raio-m);
+  background: rgb(20 22 74 / 0.28);
+  box-shadow: inset 0 3px 8px rgb(20 22 74 / 0.4);
+}
+
+.rotuloBandeja {
+  font-size: var(--texto-pequeno);
+  font-weight: 900;
+  color: var(--creme-carta);
+}
+
+.pecasBandeja {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+}
+
+.pecaBandeja {
+  width: 24px;
+  height: 24px;
+  margin-right: -6px;
+}
+
+.pecaBandeja .disco {
+  border-width: 2px;
+}
+
+/* ---------------- Tabuleiro ---------------- */
+.moldura {
+  align-self: center;
+  width: var(--tab);
+  height: var(--tab);
+  padding: calc(var(--tab) * 0.035);
+  border-radius: 18px;
+  border: var(--borda-grossa);
+  /* Moldura "de madeira" em tons de marinho e azul */
+  background:
+    repeating-linear-gradient(
+      100deg,
+      rgb(255 255 255 / 0.05) 0 6px,
+      rgb(0 0 0 / 0.06) 6px 13px,
+      rgb(255 255 255 / 0.03) 13px 22px
+    ),
+    linear-gradient(145deg, #2b2f8f, #14164a 60%, #1c1c8a);
+  box-shadow:
+    inset 0 0 0 3px rgb(192 214 250 / 0.35),
+    inset 0 6px 14px rgb(255 255 255 / 0.12),
+    0 10px 0 var(--marinho),
+    0 18px 30px rgb(20 22 74 / 0.45);
+}
+
+.tabuleiro {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  grid-template-rows: repeat(8, 1fr);
+  border: 3px solid var(--marinho);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.casa {
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.claraCasa {
+  background: #f7f1e3;
+}
+
+.escuraCasa {
+  background:
+    radial-gradient(circle at 30% 25%, rgb(255 255 255 / 0.1), transparent 60%),
+    var(--azul);
+}
+
+.ultimoCaio {
+  box-shadow:
+    inset 0 0 0 5px rgb(237 121 51 / 0.9),
+    inset 0 0 18px 4px rgb(237 121 51 / 0.55);
+}
+
+.casaDestino {
+  cursor: pointer;
+}
+
+.ponto {
+  width: 34%;
+  height: 34%;
+  border-radius: 50%;
+  background: var(--verde-acerto);
+  border: 3px solid var(--creme-carta);
+  box-shadow: 0 0 10px 2px rgb(30 132 73 / 0.7);
+  animation: pontoPulsa 1.4s ease-in-out infinite;
+  z-index: 3;
+  pointer-events: none;
+}
+
+@keyframes pontoPulsa {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.15);
+  }
+}
+
+/* Camada das peças: posições animadas por cima das casas */
+.camadaPecas {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.peca {
+  position: absolute;
+  width: 12.5%;
+  height: 12.5%;
+  display: grid;
+  place-items: center;
+}
+
+.pecaInterna {
+  width: 82%;
+  height: 82%;
+  border-radius: 50%;
+  pointer-events: auto;
+  touch-action: none;
+  transition:
+    transform var(--dur-rapida) var(--easing),
+    box-shadow var(--dur-media) var(--easing);
+}
+
+.pecaInterna[data-origem] {
+  cursor: pointer;
+}
+
+.balanco {
+  width: 100%;
+  height: 100%;
+}
+
+/* Disco com relevo */
+.disco {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 3px solid var(--marinho);
+  display: grid;
+  place-items: center;
+}
+
+.disco::after {
+  /* anel interno em relevo */
+  content: '';
+  position: absolute;
+  inset: 16%;
+  border-radius: 50%;
+  border: 2px solid rgb(20 22 74 / 0.25);
+  box-shadow: inset 0 2px 3px rgb(255 255 255 / 0.4);
+}
+
+.clara {
+  background: radial-gradient(circle at 35% 30%, #ffffff, #f7f1e3 45%, #d9cdb1 100%);
+  box-shadow:
+    0 4px 0 #a8986f,
+    0 6px 10px rgb(20 22 74 / 0.45);
+}
+
+.escura {
+  background: radial-gradient(circle at 35% 30%, #4b4f9e, #1c1f63 50%, #0c0d33 100%);
+  border-color: #c0d6fa;
+  box-shadow:
+    0 4px 0 #07082a,
+    0 6px 10px rgb(0 0 0 / 0.5);
+}
+
+.escura::after {
+  border-color: rgb(192 214 250 / 0.35);
+  box-shadow: inset 0 2px 3px rgb(255 255 255 / 0.15);
+}
+
+.coroa {
+  position: relative;
+  z-index: 1;
+  width: 62%;
+  height: 62%;
+  filter: drop-shadow(0 2px 0 rgb(20 22 74 / 0.5));
+}
+
+/* Peças que podem jogar */
+.podeJogar {
+  box-shadow: 0 0 0 4px rgb(255 253 248 / 0.75);
+}
+
+.deveCapturar {
+  animation: deveCapturar 1.2s ease-in-out infinite;
+}
+
+@keyframes deveCapturar {
+  0%,
+  100% {
+    box-shadow:
+      0 0 0 4px var(--laranja),
+      0 0 12px 4px rgb(237 121 51 / 0.6);
+  }
+  50% {
+    box-shadow:
+      0 0 0 6px var(--laranja),
+      0 0 22px 9px rgb(237 121 51 / 0.8);
+  }
+}
+
+.selecionada {
+  transform: translateY(-5px) scale(1.08);
+  box-shadow:
+    0 0 0 5px var(--laranja),
+    0 0 0 8px var(--marinho),
+    0 12px 18px rgb(20 22 74 / 0.45);
+}
+
+/* ---------------- Painel direito ---------------- */
+.painel {
+  justify-self: start;
+  align-self: center;
+  width: 220px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--esp-4);
+}
+
+.nivel {
+  align-self: flex-start;
+  padding: 4px 16px;
+  border: var(--borda);
+  border-radius: var(--raio-pilula);
+  background: var(--laranja);
+  color: var(--marinho);
+  font-weight: 900;
+  font-size: var(--texto-base);
+}
+
+.contagem {
+  display: flex;
+  flex-direction: column;
+  gap: var(--esp-2);
+  padding: var(--esp-3) var(--esp-4);
+  border: var(--borda-grossa);
+  border-radius: var(--raio-g);
+  background: var(--azul-claro);
+  color: var(--marinho);
+  box-shadow: var(--sombra-solida);
+}
+
+.rotuloContagem {
+  font-size: var(--texto-pequeno);
+  font-weight: 900;
+}
+
+.linhaContagem {
+  display: flex;
+  align-items: center;
+  gap: var(--esp-3);
+  font-size: var(--texto-base);
+  font-weight: 800;
+}
+
+.linhaContagem strong {
+  min-width: 36px;
+  font-family: var(--fonte-titulo);
+  font-weight: 400;
+  font-size: var(--texto-xl);
+  color: var(--azul-royal);
+}
+
+.discoMini {
+  width: 34px;
+  height: 34px;
+  flex: none;
+}
+
+.empateAviso {
+  margin: 0;
+  padding: var(--esp-2) var(--esp-3);
+  border-radius: var(--raio-m);
+  background: rgb(20 22 74 / 0.35);
+  color: var(--creme-carta);
+  font-size: var(--texto-pequeno);
+  font-weight: 800;
+}
