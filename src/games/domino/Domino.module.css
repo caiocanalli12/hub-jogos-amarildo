@@ -1,0 +1,367 @@
+/* ---------------- Peça ---------------- */
+.pedra {
+  display: block;
+  flex: none;
+  overflow: visible;
+  filter: drop-shadow(0 3px 0 rgb(20 22 74 / 0.45)) drop-shadow(0 5px 6px rgb(20 22 74 / 0.3));
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.pedraDeitada {
+  width: calc(var(--u) * 2);
+  height: var(--u);
+}
+
+.pedraEmPe {
+  width: var(--u);
+  height: calc(var(--u) * 2);
+}
+
+/* ---------------- Tela ---------------- */
+.tela {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--esp-2);
+}
+
+.linhaCaio,
+.linhaJogador {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.linhaCaio {
+  --u-caio: clamp(22px, 3.8vh, 34px);
+  --u: var(--u-caio);
+  min-height: calc(var(--u-caio) * 2 + 40px);
+}
+
+.linhaJogador {
+  --u-mao: clamp(40px, 7.2vh, 64px);
+  --u: var(--u-mao);
+  min-height: calc(var(--u-mao) * 2 + 24px);
+  align-items: flex-end;
+}
+
+.retrato {
+  position: absolute;
+  left: var(--esp-4);
+  z-index: 1;
+}
+
+.linhaCaio .retrato {
+  top: 0;
+}
+
+.linhaJogador .retrato {
+  bottom: 0;
+}
+
+/* ---------------- Caio ---------------- */
+.caio {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.maoCaio {
+  display: flex;
+  align-items: center;
+  min-height: calc(var(--u-caio) * 2);
+  perspective: 600px;
+}
+
+.pedraCaio {
+  flex: none;
+}
+
+.contagem {
+  padding: 2px 14px;
+  border: var(--borda);
+  border-radius: var(--raio-pilula);
+  background: var(--creme-carta);
+  color: var(--marinho);
+  font-size: var(--texto-pequeno);
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.balao {
+  position: absolute;
+  left: calc(100% + 12px);
+  top: 50%;
+  transform: translateY(-50%);
+  width: max-content;
+  max-width: min(380px, 28vw);
+  z-index: 30;
+}
+
+.balao > * {
+  white-space: normal;
+}
+
+.balaoGrande {
+  transform: translateY(-50%) scale(1.5);
+  transform-origin: left center;
+}
+
+/* Monte */
+.ladoMonte {
+  position: absolute;
+  right: var(--esp-4);
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.monte {
+  --u: 30px;
+  position: relative;
+  width: calc(var(--u) + 14px);
+  height: calc(var(--u) * 2 + 8px);
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  background: none;
+  cursor: default;
+}
+
+.monte:not(:disabled) {
+  cursor: pointer;
+}
+
+.monteBase {
+  position: absolute;
+}
+
+.monte1 {
+  left: 0;
+  top: 0;
+}
+.monte2 {
+  left: 5px;
+  top: 4px;
+}
+.monte3 {
+  left: 10px;
+  top: 8px;
+}
+
+.monte1 {
+  z-index: 3;
+}
+.monte2 {
+  z-index: 2;
+}
+.monte3 {
+  z-index: 1;
+}
+
+.monteVazio {
+  position: absolute;
+  inset: 0 6px 8px 0;
+  border: 3px dashed rgb(255 253 248 / 0.5);
+  border-radius: 10px;
+}
+
+.monteAtivo {
+  animation: monteBrilho 1.6s ease-in-out infinite;
+}
+
+@keyframes monteBrilho {
+  0%,
+  100% {
+    box-shadow:
+      0 0 0 4px var(--laranja),
+      0 0 14px 4px rgb(237 121 51 / 0.5);
+  }
+  50% {
+    box-shadow:
+      0 0 0 6px var(--laranja),
+      0 0 26px 10px rgb(237 121 51 / 0.7);
+  }
+}
+
+.rotuloMonte {
+  font-size: var(--texto-pequeno);
+  font-weight: 900;
+  color: var(--creme-carta);
+  text-shadow: 0 2px 0 var(--marinho);
+  white-space: nowrap;
+}
+
+/* ---------------- Mesa ---------------- */
+.mesa {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  margin: 0 var(--esp-2);
+  padding: 10px;
+  border-radius: var(--raio-g);
+  border: 3px dashed rgb(255 253 248 / 0.28);
+  background: radial-gradient(ellipse at center, rgb(20 22 74 / 0.08), rgb(20 22 74 / 0.24));
+  box-shadow: inset 0 4px 14px rgb(20 22 74 / 0.3);
+  transition:
+    border-color var(--dur-media) var(--easing),
+    box-shadow var(--dur-media) var(--easing);
+}
+
+.mesaValida {
+  border-color: rgb(30 132 73 / 0.95);
+  box-shadow:
+    inset 0 4px 14px rgb(20 22 74 / 0.3),
+    0 0 0 4px rgb(30 132 73 / 0.35);
+  cursor: pointer;
+}
+
+.campo {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.pecaMesa {
+  position: absolute;
+  pointer-events: none;
+}
+
+.pecaMesa .pedra {
+  width: 100%;
+  height: 100%;
+}
+
+/* Peça que dá o direito de começar: onde ela vai cair */
+.vaga {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: calc(var(--u) * 2);
+  height: var(--u);
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  border: 3px dashed rgb(255 253 248 / 0.65);
+  border-radius: 14px;
+  color: var(--creme-carta);
+  font-size: var(--texto-pequeno);
+  font-weight: 900;
+  pointer-events: none;
+}
+
+.vagaEmPe {
+  width: var(--u);
+  height: calc(var(--u) * 2);
+}
+
+.vagaValida {
+  border-color: var(--verde-acerto);
+  background: rgb(30 132 73 / 0.35);
+  animation: pontaPulsa 1.3s ease-in-out infinite;
+}
+
+/* Pontas abertas */
+.ponta {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  border: 3px dashed var(--marinho);
+  border-radius: 12px;
+  background: rgb(255 253 248 / 0.9);
+  color: var(--marinho);
+  font-family: var(--fonte-titulo);
+  line-height: 1;
+  box-shadow: 0 3px 0 rgb(20 22 74 / 0.4);
+  cursor: default;
+  z-index: 4;
+}
+
+.pontaValida {
+  border: 4px solid var(--creme-carta);
+  background: var(--verde-acerto);
+  color: var(--creme-carta);
+  cursor: pointer;
+  animation: pontaPulsa 1.2s ease-in-out infinite;
+}
+
+@keyframes pontaPulsa {
+  0%,
+  100% {
+    box-shadow:
+      0 0 0 3px rgb(30 132 73 / 0.9),
+      0 0 12px 4px rgb(30 132 73 / 0.6);
+  }
+  50% {
+    box-shadow:
+      0 0 0 6px rgb(30 132 73 / 0.9),
+      0 0 24px 10px rgb(30 132 73 / 0.75);
+  }
+}
+
+/* ---------------- Mão do Amarildo ---------------- */
+.maoJogador {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  max-width: calc(100% - 220px);
+  padding-top: 18px;
+}
+
+.lugarMao {
+  flex: none;
+}
+
+.origemMao {
+  touch-action: none;
+  border-radius: 12px;
+}
+
+.origemMao[data-origem] {
+  cursor: pointer;
+}
+
+.elevacao {
+  transition:
+    transform var(--dur-media) var(--easing),
+    filter var(--dur-media) var(--easing),
+    opacity var(--dur-media) var(--easing);
+}
+
+.jogavel {
+  transform: translateY(-16px);
+  filter: drop-shadow(0 0 0 var(--creme-carta));
+}
+
+.jogavel :global(svg),
+.jogavel > svg {
+  filter: drop-shadow(0 0 7px rgb(255 253 248 / 0.9)) drop-shadow(0 8px 8px rgb(20 22 74 / 0.35));
+}
+
+.apagada {
+  opacity: 0.72;
+  filter: saturate(0.7) brightness(0.82);
+}
+
+.escolhida {
+  transform: translateY(-26px) scale(1.05);
+}
+
+.escolhida > svg {
+  filter: drop-shadow(0 0 0 4px var(--laranja)) drop-shadow(0 0 10px var(--laranja)) drop-shadow(0 10px 10px rgb(20 22 74 / 0.4));
+}
+
+.passar {
+  position: absolute;
+  right: var(--esp-4);
+  bottom: 0;
+}
