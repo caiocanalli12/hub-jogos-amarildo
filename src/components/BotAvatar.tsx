@@ -14,7 +14,7 @@ export interface BotAvatarProps {
 
 const NOME = 'Caio';
 
-/** Avatar do adversário Caio. Tenta /img/caio.png; se não existir, mostra um "C" em creme. */
+/** Avatar do adversário Caio. Tenta /img/caio-rosto.webp; se não existir, mostra um "C" em creme. */
 export function BotAvatar({ tamanho = 88, ativo = false, nomeVisivel = true, sobre = 'papel' }: BotAvatarProps) {
   const [semFoto, setSemFoto] = useState(false);
 
@@ -26,7 +26,7 @@ export function BotAvatar({ tamanho = 88, ativo = false, nomeVisivel = true, sob
             C
           </span>
         ) : (
-          <img src="/img/caio.png" alt="" className={styles.foto} onError={() => setSemFoto(true)} draggable={false} />
+          <img src="/img/caio-rosto.webp" alt="" className={styles.foto} onError={() => setSemFoto(true)} draggable={false} />
         )}
       </div>
       {nomeVisivel && <figcaption className={`${styles.nome} ${sobre === 'feltro' ? styles.nomeClaro : ''}`}>{NOME}</figcaption>}

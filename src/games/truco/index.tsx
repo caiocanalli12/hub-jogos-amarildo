@@ -6,7 +6,7 @@ import { FeltTable } from '../../components/FeltTable';
 import { StatusBar, type TomStatus } from '../../components/StatusBar';
 import { ResultOverlay } from '../../components/ResultOverlay';
 import { Modal } from '../../components/Modal';
-import { BotAvatar } from '../../components/BotAvatar';
+import { Retrato } from '../../components/Retrato';
 import { SpeechBubble } from '../../components/SpeechBubble';
 import { IconeNaipe, PlayingCard } from '../../components/PlayingCard';
 import { useClickOrDrag } from '../../hooks/useClickOrDrag';
@@ -274,15 +274,19 @@ export default function Truco() {
         <div className={styles.layout}>
           {/* ----------- Área de jogo ----------- */}
           <div className={styles.jogo}>
-            <div className={styles.caio}>
-              <BotAvatar tamanho={64} sobre="feltro" ativo={caioPrecisaAgir(mao) && !pausa} />
-              <div className={styles.maoCaio} aria-label={`O Caio tem ${mao.maos.caio.length} cartas`}>
-                {mao.maos.caio.map((c) => (
-                  <PlayingCard key={c.id} valor={c.valor} naipe={c.naipe} virada tamanho="mini" />
-                ))}
+            <div className={styles.linhaCaio}>
+              <div className={styles.retrato}>
+                <Retrato quem="caio" tamanho={76} ativo={caioPrecisaAgir(mao) && !pausa && !vencedor} />
               </div>
-              <div className={`${styles.balao} ${balao?.tipo === 'grito' ? styles.balaoGrande : ''}`}>
-                <SpeechBubble texto={balao?.texto} tipo={balao?.tipo} lado="esquerda" />
+              <div className={styles.caio}>
+                <div className={styles.maoCaio} aria-label={`O Caio tem ${mao.maos.caio.length} cartas`}>
+                  {mao.maos.caio.map((c) => (
+                    <PlayingCard key={c.id} valor={c.valor} naipe={c.naipe} virada tamanho="mini" />
+                  ))}
+                </div>
+                <div className={`${styles.balao} ${balao?.tipo === 'grito' ? styles.balaoGrande : ''}`}>
+                  <SpeechBubble texto={balao?.texto} tipo={balao?.tipo} lado="esquerda" />
+                </div>
               </div>
             </div>
 
@@ -331,32 +335,37 @@ export default function Truco() {
               )}
             </div>
 
-            <div className={styles.maoJogador}>
-              {selecionada && podeCobrir(mao) && minhaVez && (
-                <button
-                  type="button"
-                  data-origem="coberta"
-                  className={styles.coberta}
-                  onClick={() => jogarMinha(selecionada.slice(1), true)}
-                >
-                  Jogar coberta
-                </button>
-              )}
-              {mao.maos.jogador.map((c) => {
-                const id = `m${c.id}`;
-                return (
-                  <PlayingCard
-                    key={c.id}
-                    valor={c.valor}
-                    naipe={c.naipe}
-                    virada={ferro}
-                    tamanho="grande"
-                    selecionada={cd.ehSelecionado(id)}
-                    balancar={cd.balanco(id)}
-                    {...(minhaVez ? cd.propsOrigem(id) : {})}
-                  />
-                );
-              })}
+            <div className={styles.linhaJogador}>
+              <div className={styles.retrato}>
+                <Retrato quem="amarildo" tamanho={76} ativo={minhaVez || !!(mao.pedido?.quem === 'caio') || mao.decisao === 'jogador'} />
+              </div>
+              <div className={styles.maoJogador}>
+                {selecionada && podeCobrir(mao) && minhaVez && (
+                  <button
+                    type="button"
+                    data-origem="coberta"
+                    className={styles.coberta}
+                    onClick={() => jogarMinha(selecionada.slice(1), true)}
+                  >
+                    Jogar coberta
+                  </button>
+                )}
+                {mao.maos.jogador.map((c) => {
+                  const id = `m${c.id}`;
+                  return (
+                    <PlayingCard
+                      key={c.id}
+                      valor={c.valor}
+                      naipe={c.naipe}
+                      virada={ferro}
+                      tamanho="grande"
+                      selecionada={cd.ehSelecionado(id)}
+                      balancar={cd.balanco(id)}
+                      {...(minhaVez ? cd.propsOrigem(id) : {})}
+                    />
+                  );
+                })}
+              </div>
             </div>
           </div>
 

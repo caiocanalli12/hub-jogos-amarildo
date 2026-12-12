@@ -64,6 +64,29 @@
   gap: var(--esp-2);
 }
 
+/* Retratos: um de cada lado da mesa, alinhados na mesma coluna à esquerda */
+.linhaCaio,
+.linhaJogador {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.retrato {
+  position: absolute;
+  left: var(--esp-4);
+  z-index: 1;
+}
+
+.linhaCaio .retrato {
+  top: 0;
+}
+
+.linhaJogador .retrato {
+  bottom: 0;
+}
+
 /* Caio em cima */
 .caio {
   position: relative;

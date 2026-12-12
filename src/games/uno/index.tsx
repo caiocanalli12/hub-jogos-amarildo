@@ -6,7 +6,7 @@ import { FeltTable } from '../../components/FeltTable';
 import { StatusBar, type TomStatus } from '../../components/StatusBar';
 import { ResultOverlay } from '../../components/ResultOverlay';
 import { Modal } from '../../components/Modal';
-import { BotAvatar } from '../../components/BotAvatar';
+import { Retrato } from '../../components/Retrato';
 import { SpeechBubble } from '../../components/SpeechBubble';
 import { useClickOrDrag } from '../../hooks/useClickOrDrag';
 import { useBotTurn } from '../../hooks/useBotTurn';
@@ -219,7 +219,11 @@ export default function Uno() {
       tremer(`m${cartaId}`);
       if (estado.comprada) avisar('Agora só dá para jogar a carta que você comprou.');
       else if (estado.acumulado > 0)
-        avisar(estado.tipoAcumulo === 'mais4' ? `Só um +4 responde. Ou compre ${estado.acumulado}.` : `Só +2 ou +4 respondem. Ou compre ${estado.acumulado}.`);
+        avisar(
+          estado.tipoAcumulo === 'mais4'
+            ? `Só um +4 responde. Ou compre ${estado.acumulado}.`
+            : `Só +2 ou +4 respondem. Ou compre ${estado.acumulado}.`,
+        );
       else avisar(`Essa não serve. Jogue ${NOME_COR[estado.corAtual].toLowerCase()}, o mesmo número ou símbolo.`);
       return;
     }
@@ -314,27 +318,31 @@ export default function Uno() {
       <FeltTable compacta>
         <div className={styles.mesa}>
           {/* ----------- Caio em cima ----------- */}
-          <div className={styles.caio}>
-            <BotAvatar tamanho={64} sobre="feltro" ativo={estado.vez === 'caio' && !vencedor} />
-            <div className={styles.maoCaio} aria-label={`O Caio tem ${estado.maos.caio.length} cartas`}>
-              {estado.maos.caio.map((c, i) => (
-                <motion.div
-                  key={c.id}
-                  className={styles.cartaCaio}
-                  style={{ marginLeft: i === 0 ? 0 : `calc(${ALTURA_CAIO} * 5 / 7 * ${estado.maos.caio.length > 10 ? -0.7 : -0.5})` }}
-                  initial={{ opacity: 0, y: 60, scale: 0.8 }}
-                  animate={{ opacity: 1, y: 0, scale: 1 }}
-                  transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
-                >
-                  <UnoCard carta={null} altura={ALTURA_CAIO} />
-                </motion.div>
-              ))}
+          <div className={styles.linhaCaio}>
+            <div className={styles.retrato}>
+              <Retrato quem="caio" tamanho={76} ativo={estado.vez === 'caio' && !vencedor} />
             </div>
-            <span className={styles.contagem}>
-              {estado.maos.caio.length} {estado.maos.caio.length === 1 ? 'carta' : 'cartas'}
-            </span>
-            <div className={`${styles.balao} ${balao?.tipo === 'grito' ? styles.balaoGrande : ''}`}>
-              <SpeechBubble texto={balao?.texto} tipo={balao?.tipo} lado="esquerda" />
+            <div className={styles.caio}>
+              <div className={styles.maoCaio} aria-label={`O Caio tem ${estado.maos.caio.length} cartas`}>
+                {estado.maos.caio.map((c, i) => (
+                  <motion.div
+                    key={c.id}
+                    className={styles.cartaCaio}
+                    style={{ marginLeft: i === 0 ? 0 : `calc(${ALTURA_CAIO} * 5 / 7 * ${estado.maos.caio.length > 10 ? -0.7 : -0.5})` }}
+                    initial={{ opacity: 0, y: 60, scale: 0.8 }}
+                    animate={{ opacity: 1, y: 0, scale: 1 }}
+                    transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
+                  >
+                    <UnoCard carta={null} altura={ALTURA_CAIO} />
+                  </motion.div>
+                ))}
+              </div>
+              <span className={styles.contagem}>
+                {estado.maos.caio.length} {estado.maos.caio.length === 1 ? 'carta' : 'cartas'}
+              </span>
+              <div className={`${styles.balao} ${balao?.tipo === 'grito' ? styles.balaoGrande : ''}`}>
+                <SpeechBubble texto={balao?.texto} tipo={balao?.tipo} lado="esquerda" />
+              </div>
             </div>
           </div>
 
@@ -451,48 +459,48 @@ export default function Uno() {
           </div>
 
           {/* ----------- Mão do Amarildo, em leque ----------- */}
-          <div className={styles.maoJogador} style={{ ['--altura-uno' as string]: ALTURA_MAO } as CSSProperties} key={inicio}>
-            {arrumar(estado.maos.jogador).map((c: Carta, i) => {
-              const id = `m${c.id}`;
-              const origem = minhaVez ? cd.propsOrigem(id) : null;
-              const { style: estiloArrasto, ...props } = origem ?? { style: undefined };
-              const estiloLeque = leque(i, n);
-              return (
-                <div
-                  key={c.id}
-                  className={styles.lugarMao}
-                  style={{ marginLeft: estiloLeque.marginLeft, zIndex: cd.ehSelecionado(id) ? 50 : i }}
-                >
-                  <div {...props} style={estiloArrasto ?? { transform: estiloLeque.transform }} className={styles.giroMao}>
-                    <motion.div
-                      initial={{ opacity: 0, y: -220, scale: 0.7 }}
-                      animate={{ opacity: 1, y: 0, scale: 1 }}
-                      transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-                    >
-                      <UnoCard
-                        carta={c}
-                        altura={ALTURA_MAO}
-                        selecionada={cd.ehSelecionado(id) || compradaMinha === c.id}
-                        jogavel={jogaveis.has(c.id)}
-                        apagada={minhaVez && !jogaveis.has(c.id)}
-                        balancar={(cd.balanco(id) ?? 0) + (tremores[id] ?? 0)}
-                      />
-                    </motion.div>
+          <div className={styles.linhaJogador}>
+            <div className={styles.retrato}>
+              <Retrato quem="amarildo" tamanho={76} ativo={minhaVez} />
+            </div>
+            <div className={styles.maoJogador} style={{ ['--altura-uno' as string]: ALTURA_MAO } as CSSProperties} key={inicio}>
+              {arrumar(estado.maos.jogador).map((c: Carta, i) => {
+                const id = `m${c.id}`;
+                const origem = minhaVez ? cd.propsOrigem(id) : null;
+                const { style: estiloArrasto, ...props } = origem ?? { style: undefined };
+                const estiloLeque = leque(i, n);
+                return (
+                  <div
+                    key={c.id}
+                    className={styles.lugarMao}
+                    style={{ marginLeft: estiloLeque.marginLeft, zIndex: cd.ehSelecionado(id) ? 50 : i }}
+                  >
+                    <div {...props} style={estiloArrasto ?? { transform: estiloLeque.transform }} className={styles.giroMao}>
+                      <motion.div
+                        initial={{ opacity: 0, y: -220, scale: 0.7 }}
+                        animate={{ opacity: 1, y: 0, scale: 1 }}
+                        transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
+                      >
+                        <UnoCard
+                          carta={c}
+                          altura={ALTURA_MAO}
+                          selecionada={cd.ehSelecionado(id) || compradaMinha === c.id}
+                          jogavel={jogaveis.has(c.id)}
+                          apagada={minhaVez && !jogaveis.has(c.id)}
+                          balancar={(cd.balanco(id) ?? 0) + (tremores[id] ?? 0)}
+                        />
+                      </motion.div>
+                    </div>
                   </div>
-                </div>
-              );
-            })}
+                );
+              })}
+            </div>
           </div>
         </div>
       </FeltTable>
 
       {/* Coringa: escolher a cor */}
-      <Modal
-        aberto={!!corPendente}
-        titulo="Escolha a cor"
-        largura={720}
-        aoFechar={() => setCorPendente(null)}
-      >
+      <Modal aberto={!!corPendente} titulo="Escolha a cor" largura={720} aoFechar={() => setCorPendente(null)}>
         <div className={styles.cores}>
           {CORES.map((cor, i) => (
             <button
