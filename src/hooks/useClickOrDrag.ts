@@ -86,6 +86,11 @@ export interface OpcoesClickOrDrag {
    * destino ou null para usar o destino que estiver embaixo do ponteiro.
    */
   destinoAoSoltar?: (origem: string, retanguloDaPeca: DOMRect) => string | null;
+  /**
+   * Opcional: clicar de novo na origem já escolhida faz uma ação (ex.: truco, "clique de novo
+   * para jogar") em vez de só desmarcar.
+   */
+  aoClicarSelecionado?: (origem: string) => void;
   /** Bloqueia tudo (ex.: vez do Caio). */
   desativado?: boolean;
   limiar?: number;
@@ -173,9 +178,15 @@ export function useClickOrDrag(opcoes: OpcoesClickOrDrag) {
     (clicado: { origem?: string | null; destino?: string | null }) => {
       cliqueTratado.current = true;
       window.setTimeout(() => (cliqueTratado.current = false), 0);
-      aplicar(resolverClique(selecionadoRef.current, clicado, regras()));
+      const atual = selecionadoRef.current;
+      if (atual != null && clicado.origem === atual && opcoesRef.current.aoClicarSelecionado) {
+        setSelecionado(null);
+        opcoesRef.current.aoClicarSelecionado(atual);
+        return;
+      }
+      aplicar(resolverClique(atual, clicado, regras()));
     },
-    [aplicar, regras],
+    [aplicar, regras, setSelecionado],
   );
 
   // Desativou (ex.: vez do Caio) → limpa seleção e arraste.
