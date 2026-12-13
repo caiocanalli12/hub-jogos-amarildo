@@ -1,0 +1,3842 @@
+[
+  {
+    "id": "f001",
+    "nivel": "facil",
+    "pergunta": "Qual é a capital do Brasil?",
+    "alternativas": [
+      "São Paulo",
+      "Rio de Janeiro",
+      "Brasília",
+      "Salvador"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "f002",
+    "nivel": "facil",
+    "pergunta": "Quantos dias tem uma semana?",
+    "alternativas": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "f003",
+    "nivel": "facil",
+    "pergunta": "Que cor surge ao misturar tinta azul com tinta amarela?",
+    "alternativas": [
+      "Laranja",
+      "Marrom",
+      "Verde",
+      "Roxo"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "f004",
+    "nivel": "facil",
+    "pergunta": "Em que dia se comemora o Natal?",
+    "alternativas": [
+      "1º de janeiro",
+      "25 de dezembro",
+      "31 de dezembro",
+      "24 de novembro"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "f005",
+    "nivel": "facil",
+    "pergunta": "Qual animal é conhecido como \"o rei da selva\"?",
+    "alternativas": [
+      "Leão",
+      "Elefante",
+      "Girafa",
+      "Tigre"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "f006",
+    "nivel": "facil",
+    "pergunta": "Quantos meses tem um ano?",
+    "alternativas": [
+      "10",
+      "12",
+      "11",
+      "13"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "f007",
+    "nivel": "facil",
+    "pergunta": "Em que planeta nós vivemos?",
+    "alternativas": [
+      "Marte",
+      "Vênus",
+      "Júpiter",
+      "Terra"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "f008",
+    "nivel": "facil",
+    "pergunta": "Em que país fica a Torre Eiffel?",
+    "alternativas": [
+      "Inglaterra",
+      "França",
+      "Itália",
+      "Espanha"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "f009",
+    "nivel": "facil",
+    "pergunta": "Quanto é 7 × 8?",
+    "alternativas": [
+      "54",
+      "56",
+      "48",
+      "64"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "f010",
+    "nivel": "facil",
+    "pergunta": "Qual é o maior oceano do planeta?",
+    "alternativas": [
+      "Ártico",
+      "Atlântico",
+      "Pacífico",
+      "Índico"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "f011",
+    "nivel": "facil",
+    "pergunta": "Qual é a língua oficial do Brasil?",
+    "alternativas": [
+      "Tupi",
+      "Português",
+      "Espanhol",
+      "Inglês"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "f012",
+    "nivel": "facil",
+    "pergunta": "Quantas patas tem uma aranha?",
+    "alternativas": [
+      "6",
+      "4",
+      "8",
+      "10"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "f013",
+    "nivel": "facil",
+    "pergunta": "Qual órgão bombeia o sangue pelo corpo?",
+    "alternativas": [
+      "Fígado",
+      "Coração",
+      "Rim",
+      "Pulmão"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "f014",
+    "nivel": "facil",
+    "pergunta": "Segundo a história oficial, quem chegou ao Brasil em 1500?",
+    "alternativas": [
+      "Pedro Álvares Cabral",
+      "Dom Pedro I",
+      "Cristóvão Colombo",
+      "Vasco da Gama"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "f015",
+    "nivel": "facil",
+    "pergunta": "Qual é o nome da moeda brasileira criada em 1994?",
+    "alternativas": [
+      "Cruzado",
+      "Cruzeiro",
+      "Peso",
+      "Real"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "f016",
+    "nivel": "facil",
+    "pergunta": "Quantos jogadores de cada time ficam em campo numa partida de futebol?",
+    "alternativas": [
+      "11",
+      "9",
+      "10",
+      "12"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "f017",
+    "nivel": "facil",
+    "pergunta": "Qual é o principal ingrediente do guacamole?",
+    "alternativas": [
+      "Chuchu",
+      "Abacate",
+      "Pepino",
+      "Tomate"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "f018",
+    "nivel": "facil",
+    "pergunta": "Qual é o feminino de \"boi\"?",
+    "alternativas": [
+      "Boia",
+      "Cabra",
+      "Égua",
+      "Vaca"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "f019",
+    "nivel": "facil",
+    "pergunta": "Qual é o plural de \"pão\"?",
+    "alternativas": [
+      "Pões",
+      "Pãoes",
+      "Pães",
+      "Pãos"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "f020",
+    "nivel": "facil",
+    "pergunta": "Qual substância deixa as folhas das plantas verdes?",
+    "alternativas": [
+      "Clorofila",
+      "Queratina",
+      "Hemoglobina",
+      "Melanina"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "f021",
+    "nivel": "facil",
+    "pergunta": "Qual inseto produz o mel?",
+    "alternativas": [
+      "Vespa",
+      "Formiga",
+      "Abelha",
+      "Borboleta"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "f022",
+    "nivel": "facil",
+    "pergunta": "Quantos lados tem um triângulo?",
+    "alternativas": [
+      "5",
+      "3",
+      "4",
+      "6"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "f023",
+    "nivel": "facil",
+    "pergunta": "Quanto é a metade de 50?",
+    "alternativas": [
+      "15",
+      "25",
+      "20",
+      "30"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "f024",
+    "nivel": "facil",
+    "pergunta": "Em que dia se comemora a Independência do Brasil?",
+    "alternativas": [
+      "7 de setembro",
+      "15 de novembro",
+      "12 de outubro",
+      "21 de abril"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "f025",
+    "nivel": "facil",
+    "pergunta": "Em qual esporte Ayrton Senna se tornou famoso?",
+    "alternativas": [
+      "Fórmula 1",
+      "Tênis",
+      "Futebol",
+      "Vôlei"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "f026",
+    "nivel": "facil",
+    "pergunta": "Em que continente fica o Brasil?",
+    "alternativas": [
+      "África",
+      "América do Sul",
+      "América do Norte",
+      "Europa"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "f027",
+    "nivel": "facil",
+    "pergunta": "Qual destes animais é um mamífero?",
+    "alternativas": [
+      "Pinguim",
+      "Jacaré",
+      "Tubarão",
+      "Baleia"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "f028",
+    "nivel": "facil",
+    "pergunta": "Qual é o satélite natural da Terra?",
+    "alternativas": [
+      "Lua",
+      "Sol",
+      "Vênus",
+      "Marte"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "f029",
+    "nivel": "facil",
+    "pergunta": "Quantas horas tem um dia?",
+    "alternativas": [
+      "20",
+      "48",
+      "24",
+      "12"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "f030",
+    "nivel": "facil",
+    "pergunta": "O que a vaca produz e usamos para fazer queijo?",
+    "alternativas": [
+      "Lã",
+      "Mel",
+      "Ovos",
+      "Leite"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "f031",
+    "nivel": "facil",
+    "pergunta": "Qual é o maior animal terrestre?",
+    "alternativas": [
+      "Girafa",
+      "Hipopótamo",
+      "Elefante-africano",
+      "Rinoceronte"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "f032",
+    "nivel": "facil",
+    "pergunta": "Quantos minutos tem uma hora?",
+    "alternativas": [
+      "30",
+      "90",
+      "60",
+      "100"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "f033",
+    "nivel": "facil",
+    "pergunta": "Qual é a estação mais fria do ano?",
+    "alternativas": [
+      "Primavera",
+      "Outono",
+      "Verão",
+      "Inverno"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "f034",
+    "nivel": "facil",
+    "pergunta": "Em qual cidade fica o Cristo Redentor?",
+    "alternativas": [
+      "Belo Horizonte",
+      "São Paulo",
+      "Rio de Janeiro",
+      "Salvador"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "f035",
+    "nivel": "facil",
+    "pergunta": "Em que dia se comemora o Dia das Crianças no Brasil?",
+    "alternativas": [
+      "25 de dezembro",
+      "12 de outubro",
+      "7 de setembro",
+      "1º de junho"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "f036",
+    "nivel": "facil",
+    "pergunta": "Qual prato brasileiro leva feijão-preto com carnes de porco?",
+    "alternativas": [
+      "Vatapá",
+      "Moqueca",
+      "Acarajé",
+      "Feijoada"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "f037",
+    "nivel": "facil",
+    "pergunta": "O sushi é um prato típico de qual país?",
+    "alternativas": [
+      "Índia",
+      "Tailândia",
+      "China",
+      "Japão"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "f038",
+    "nivel": "facil",
+    "pergunta": "Quantos anos tem um século?",
+    "alternativas": [
+      "50",
+      "1.000",
+      "10",
+      "100"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "f039",
+    "nivel": "facil",
+    "pergunta": "Qual é o antônimo de \"alto\"?",
+    "alternativas": [
+      "Baixo",
+      "Grande",
+      "Forte",
+      "Largo"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "f040",
+    "nivel": "facil",
+    "pergunta": "Qual animal é famoso por mudar de cor?",
+    "alternativas": [
+      "Cobra",
+      "Tartaruga",
+      "Camaleão",
+      "Sapo"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "f041",
+    "nivel": "facil",
+    "pergunta": "Qual é o maior planeta do Sistema Solar?",
+    "alternativas": [
+      "Terra",
+      "Saturno",
+      "Júpiter",
+      "Netuno"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "f042",
+    "nivel": "facil",
+    "pergunta": "Em qual esporte se usa raquete e peteca?",
+    "alternativas": [
+      "Squash",
+      "Badminton",
+      "Pingue-pongue",
+      "Tênis"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "f043",
+    "nivel": "facil",
+    "pergunta": "Quantos dias tem fevereiro num ano bissexto?",
+    "alternativas": [
+      "29",
+      "31",
+      "28",
+      "30"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "f044",
+    "nivel": "facil",
+    "pergunta": "O pão de queijo é típico de qual estado?",
+    "alternativas": [
+      "Rio Grande do Sul",
+      "Minas Gerais",
+      "Bahia",
+      "Pará"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "f045",
+    "nivel": "facil",
+    "pergunta": "Qual destes é um instrumento de cordas?",
+    "alternativas": [
+      "Trompete",
+      "Flauta",
+      "Tambor",
+      "Violão"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "f046",
+    "nivel": "facil",
+    "pergunta": "Quanto é 100 − 37?",
+    "alternativas": [
+      "73",
+      "63",
+      "53",
+      "67"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "f047",
+    "nivel": "facil",
+    "pergunta": "Como se chama o filhote do cavalo?",
+    "alternativas": [
+      "Leitão",
+      "Cabrito",
+      "Bezerro",
+      "Potro"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "f048",
+    "nivel": "facil",
+    "pergunta": "Qual gás precisamos respirar para viver?",
+    "alternativas": [
+      "Hélio",
+      "Gás de cozinha",
+      "Oxigênio",
+      "Gás carbônico"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "f049",
+    "nivel": "facil",
+    "pergunta": "Qual é a capital de Portugal?",
+    "alternativas": [
+      "Lisboa",
+      "Coimbra",
+      "Porto",
+      "Madri"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "f050",
+    "nivel": "facil",
+    "pergunta": "Qual é a capital da Argentina?",
+    "alternativas": [
+      "Buenos Aires",
+      "Santiago",
+      "Lima",
+      "Montevidéu"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "f051",
+    "nivel": "facil",
+    "pergunta": "Em qual região do Brasil fica a maior parte da Floresta Amazônica?",
+    "alternativas": [
+      "Sul",
+      "Norte",
+      "Sudeste",
+      "Nordeste"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "f052",
+    "nivel": "facil",
+    "pergunta": "Qual estado brasileiro usa a sigla PE?",
+    "alternativas": [
+      "Paraíba",
+      "Piauí",
+      "Pará",
+      "Pernambuco"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "f053",
+    "nivel": "facil",
+    "pergunta": "Qual é o feminino de \"ator\"?",
+    "alternativas": [
+      "Atoa",
+      "Atora",
+      "Atrice",
+      "Atriz"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "f054",
+    "nivel": "facil",
+    "pergunta": "Para fazer o mel, o que as abelhas recolhem das flores?",
+    "alternativas": [
+      "Orvalho",
+      "Seiva",
+      "Néctar",
+      "Resina"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "f055",
+    "nivel": "facil",
+    "pergunta": "Quanto é 9 + 6?",
+    "alternativas": [
+      "13",
+      "15",
+      "14",
+      "16"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "f056",
+    "nivel": "facil",
+    "pergunta": "Quais são as cores da bandeira do Brasil?",
+    "alternativas": [
+      "Azul, branco, vermelho e verde",
+      "Verde, amarelo, azul e branco",
+      "Verde, amarelo, vermelho e branco",
+      "Verde, amarelo, preto e branco"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "f057",
+    "nivel": "facil",
+    "pergunta": "Qual festa de junho tem quadrilha, fogueira e pamonha?",
+    "alternativas": [
+      "Festa junina",
+      "Réveillon",
+      "Folia de Reis",
+      "Carnaval"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "f058",
+    "nivel": "facil",
+    "pergunta": "Qual é o primeiro mês do ano?",
+    "alternativas": [
+      "Março",
+      "Fevereiro",
+      "Dezembro",
+      "Janeiro"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "f059",
+    "nivel": "facil",
+    "pergunta": "Quantas cordas tem um violão comum?",
+    "alternativas": [
+      "7",
+      "5",
+      "4",
+      "6"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "f060",
+    "nivel": "facil",
+    "pergunta": "Qual animal é chamado de \"o melhor amigo do homem\"?",
+    "alternativas": [
+      "Cavalo",
+      "Gato",
+      "Cachorro",
+      "Papagaio"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "f061",
+    "nivel": "facil",
+    "pergunta": "Qual destes alimentos é uma fruta?",
+    "alternativas": [
+      "Alface",
+      "Cenoura",
+      "Batata",
+      "Banana"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "f062",
+    "nivel": "facil",
+    "pergunta": "O que o termômetro mede?",
+    "alternativas": [
+      "Altura",
+      "Pressão",
+      "Peso",
+      "Temperatura"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "f063",
+    "nivel": "facil",
+    "pergunta": "Pela lei brasileira, com quantos anos se atinge a maioridade?",
+    "alternativas": [
+      "21",
+      "17",
+      "18",
+      "16"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "f064",
+    "nivel": "facil",
+    "pergunta": "Qual é o maior país da América do Sul?",
+    "alternativas": [
+      "Brasil",
+      "Colômbia",
+      "Peru",
+      "Argentina"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "f065",
+    "nivel": "facil",
+    "pergunta": "Quantas unidades tem uma dúzia?",
+    "alternativas": [
+      "12",
+      "24",
+      "6",
+      "10"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "f066",
+    "nivel": "facil",
+    "pergunta": "Qual destes animais consegue voar?",
+    "alternativas": [
+      "Pinguim",
+      "Morcego",
+      "Ema",
+      "Avestruz"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "f067",
+    "nivel": "facil",
+    "pergunta": "De que material é feita a maior parte do papel?",
+    "alternativas": [
+      "Plástico",
+      "Madeira",
+      "Algodão",
+      "Areia"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "f068",
+    "nivel": "facil",
+    "pergunta": "Em qual esporte o Brasil venceu a Copa do Mundo de 1970?",
+    "alternativas": [
+      "Basquete",
+      "Futebol",
+      "Vôlei",
+      "Handebol"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "f069",
+    "nivel": "facil",
+    "pergunta": "Qual é o nome do famoso estádio de futebol do Rio de Janeiro?",
+    "alternativas": [
+      "Mineirão",
+      "Morumbi",
+      "Maracanã",
+      "Pacaembu"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "f070",
+    "nivel": "facil",
+    "pergunta": "Quem ficou conhecido como o \"Rei do Futebol\"?",
+    "alternativas": [
+      "Romário",
+      "Zico",
+      "Pelé",
+      "Garrincha"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "f071",
+    "nivel": "facil",
+    "pergunta": "Qual destes animais é um réptil?",
+    "alternativas": [
+      "Golfinho",
+      "Sapo",
+      "Salamandra",
+      "Jacaré"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "f072",
+    "nivel": "facil",
+    "pergunta": "Antes de virar borboleta, o inseto é uma…",
+    "alternativas": [
+      "Lagarta",
+      "Girino",
+      "Minhoca",
+      "Formiga"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "f073",
+    "nivel": "facil",
+    "pergunta": "Quantos zeros tem o número mil?",
+    "alternativas": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "f074",
+    "nivel": "facil",
+    "pergunta": "Qual é a capital da Bahia?",
+    "alternativas": [
+      "Salvador",
+      "Ilhéus",
+      "Fortaleza",
+      "Recife"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "f075",
+    "nivel": "facil",
+    "pergunta": "Qual é a capital de Minas Gerais?",
+    "alternativas": [
+      "Uberlândia",
+      "Juiz de Fora",
+      "Belo Horizonte",
+      "Ouro Preto"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "f076",
+    "nivel": "facil",
+    "pergunta": "Qual é a capital do Rio Grande do Sul?",
+    "alternativas": [
+      "Florianópolis",
+      "Caxias do Sul",
+      "Pelotas",
+      "Porto Alegre"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "f077",
+    "nivel": "facil",
+    "pergunta": "Qual país tem o formato de uma bota no mapa?",
+    "alternativas": [
+      "Itália",
+      "Espanha",
+      "Grécia",
+      "Chile"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "f078",
+    "nivel": "facil",
+    "pergunta": "Como se chama o filhote da galinha?",
+    "alternativas": [
+      "Leitão",
+      "Cordeiro",
+      "Pintinho",
+      "Patinho"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "f079",
+    "nivel": "facil",
+    "pergunta": "Quanto é 15 + 15?",
+    "alternativas": [
+      "30",
+      "20",
+      "35",
+      "25"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "f080",
+    "nivel": "facil",
+    "pergunta": "Qual personagem tem o nariz que cresce quando mente?",
+    "alternativas": [
+      "Aladim",
+      "Pinóquio",
+      "Peter Pan",
+      "Saci"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "f081",
+    "nivel": "facil",
+    "pergunta": "Qual personagem do folclore tem uma perna só e usa gorro vermelho?",
+    "alternativas": [
+      "Curupira",
+      "Saci-Pererê",
+      "Boto",
+      "Mula sem cabeça"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "f082",
+    "nivel": "facil",
+    "pergunta": "Qual personagem do folclore tem os pés virados para trás?",
+    "alternativas": [
+      "Saci-Pererê",
+      "Boitatá",
+      "Iara",
+      "Curupira"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "f083",
+    "nivel": "facil",
+    "pergunta": "Como se chama quem nasce na cidade do Rio de Janeiro?",
+    "alternativas": [
+      "Paulistano",
+      "Carioca",
+      "Capixaba",
+      "Gaúcho"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "f084",
+    "nivel": "facil",
+    "pergunta": "Quantas rodas tem uma bicicleta comum?",
+    "alternativas": [
+      "4",
+      "2",
+      "3",
+      "1"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "f085",
+    "nivel": "facil",
+    "pergunta": "Com qual parte do corpo sentimos o cheiro das coisas?",
+    "alternativas": [
+      "Boca",
+      "Ouvido",
+      "Nariz",
+      "Olho"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "f086",
+    "nivel": "facil",
+    "pergunta": "Somando as duas mãos, quantos dedos nós temos?",
+    "alternativas": [
+      "5",
+      "8",
+      "10",
+      "12"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "f087",
+    "nivel": "facil",
+    "pergunta": "Meio mais meio é igual a quanto?",
+    "alternativas": [
+      "Meio",
+      "Dois",
+      "Um quarto",
+      "Um inteiro"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "f088",
+    "nivel": "facil",
+    "pergunta": "Qual é o metal da medalha de primeiro lugar?",
+    "alternativas": [
+      "Ouro",
+      "Prata",
+      "Bronze",
+      "Cobre"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "f089",
+    "nivel": "facil",
+    "pergunta": "Em que estação do ano as folhas das árvores costumam cair?",
+    "alternativas": [
+      "Outono",
+      "Inverno",
+      "Primavera",
+      "Verão"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "f090",
+    "nivel": "facil",
+    "pergunta": "Qual festa brasileira tem escolas de samba e blocos de rua?",
+    "alternativas": [
+      "Festa junina",
+      "Natal",
+      "Páscoa",
+      "Carnaval"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "f091",
+    "nivel": "facil",
+    "pergunta": "Qual é o principal ingrediente da pipoca?",
+    "alternativas": [
+      "Trigo",
+      "Feijão",
+      "Milho",
+      "Arroz"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "f092",
+    "nivel": "facil",
+    "pergunta": "O brigadeiro é feito com leite condensado, manteiga e…",
+    "alternativas": [
+      "Chocolate em pó",
+      "Café",
+      "Amendoim",
+      "Coco ralado"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "f093",
+    "nivel": "facil",
+    "pergunta": "Qual destes NÃO é um planeta?",
+    "alternativas": [
+      "Mercúrio",
+      "Sol",
+      "Saturno",
+      "Marte"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "f094",
+    "nivel": "facil",
+    "pergunta": "Quantas vogais tem o nosso alfabeto?",
+    "alternativas": [
+      "7",
+      "4",
+      "5",
+      "6"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "f095",
+    "nivel": "facil",
+    "pergunta": "Qual aparelho é usado para ver coisas muito pequenas?",
+    "alternativas": [
+      "Telescópio",
+      "Microscópio",
+      "Periscópio",
+      "Binóculo"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "f096",
+    "nivel": "facil",
+    "pergunta": "Para qual direção aponta a agulha de uma bússola?",
+    "alternativas": [
+      "Norte",
+      "Sul",
+      "Leste",
+      "Oeste"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "f097",
+    "nivel": "facil",
+    "pergunta": "Que nome se dá à festa da noite de 31 de dezembro?",
+    "alternativas": [
+      "Natal",
+      "Páscoa",
+      "Carnaval",
+      "Réveillon"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "f098",
+    "nivel": "facil",
+    "pergunta": "O que é uma jabuticaba?",
+    "alternativas": [
+      "Uma dança",
+      "Uma fruta",
+      "Uma ave",
+      "Um peixe"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "f099",
+    "nivel": "facil",
+    "pergunta": "Qual destes animais é um peixe?",
+    "alternativas": [
+      "Baleia",
+      "Golfinho",
+      "Foca",
+      "Tubarão"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "f100",
+    "nivel": "facil",
+    "pergunta": "Que parte da planta fica embaixo da terra e absorve água?",
+    "alternativas": [
+      "Fruto",
+      "Raiz",
+      "Flor",
+      "Folha"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "f101",
+    "nivel": "facil",
+    "pergunta": "Qual é o principal rio da Amazônia?",
+    "alternativas": [
+      "Paraná",
+      "Tietê",
+      "Amazonas",
+      "São Francisco"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "f102",
+    "nivel": "facil",
+    "pergunta": "O Pão de Açúcar é um ponto turístico de qual cidade?",
+    "alternativas": [
+      "Recife",
+      "Florianópolis",
+      "Rio de Janeiro",
+      "Salvador"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "f103",
+    "nivel": "facil",
+    "pergunta": "Quantos jogadores de cada time ficam em quadra no vôlei?",
+    "alternativas": [
+      "7",
+      "6",
+      "5",
+      "11"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "f104",
+    "nivel": "facil",
+    "pergunta": "Que ave faz \"cocoricó\" de manhã?",
+    "alternativas": [
+      "Galo",
+      "Ganso",
+      "Peru",
+      "Pato"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "f105",
+    "nivel": "facil",
+    "pergunta": "O Brasil faz fronteira com qual destes países?",
+    "alternativas": [
+      "Argentina",
+      "Equador",
+      "México",
+      "Chile"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "f106",
+    "nivel": "facil",
+    "pergunta": "Qual é a capital do Ceará?",
+    "alternativas": [
+      "Teresina",
+      "São Luís",
+      "Fortaleza",
+      "Natal"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "f107",
+    "nivel": "facil",
+    "pergunta": "Qual é a capital de Pernambuco?",
+    "alternativas": [
+      "Recife",
+      "João Pessoa",
+      "Olinda",
+      "Maceió"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "f108",
+    "nivel": "facil",
+    "pergunta": "Quanto é o dobro de 8?",
+    "alternativas": [
+      "14",
+      "12",
+      "16",
+      "18"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "f109",
+    "nivel": "facil",
+    "pergunta": "Qual fruta é usada na caipirinha tradicional?",
+    "alternativas": [
+      "Abacaxi",
+      "Maracujá",
+      "Laranja",
+      "Limão"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "f110",
+    "nivel": "facil",
+    "pergunta": "De qual cereal é feita a farinha do pão francês?",
+    "alternativas": [
+      "Aveia",
+      "Arroz",
+      "Trigo",
+      "Milho"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "f111",
+    "nivel": "facil",
+    "pergunta": "Qual estado brasileiro é famoso pelo chimarrão?",
+    "alternativas": [
+      "Pará",
+      "Bahia",
+      "Goiás",
+      "Rio Grande do Sul"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "f112",
+    "nivel": "facil",
+    "pergunta": "Em que dia se comemora o Dia do Trabalhador?",
+    "alternativas": [
+      "7 de setembro",
+      "1º de abril",
+      "15 de novembro",
+      "1º de maio"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "f113",
+    "nivel": "facil",
+    "pergunta": "Qual data é conhecida como o \"Dia da Mentira\"?",
+    "alternativas": [
+      "13 de agosto",
+      "31 de outubro",
+      "1º de maio",
+      "1º de abril"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "f114",
+    "nivel": "facil",
+    "pergunta": "Em que dia é o feriado de Tiradentes?",
+    "alternativas": [
+      "21 de abril",
+      "7 de setembro",
+      "22 de abril",
+      "2 de novembro"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "f115",
+    "nivel": "facil",
+    "pergunta": "Quantos segundos tem um minuto?",
+    "alternativas": [
+      "60",
+      "30",
+      "120",
+      "100"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "f116",
+    "nivel": "facil",
+    "pergunta": "O Sol é um(a)…",
+    "alternativas": [
+      "Cometa",
+      "Satélite",
+      "Planeta",
+      "Estrela"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "f117",
+    "nivel": "facil",
+    "pergunta": "Qual animal tem uma tromba comprida?",
+    "alternativas": [
+      "Elefante",
+      "Girafa",
+      "Hipopótamo",
+      "Rinoceronte"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "f118",
+    "nivel": "facil",
+    "pergunta": "Qual é a capital da Espanha?",
+    "alternativas": [
+      "Sevilha",
+      "Lisboa",
+      "Barcelona",
+      "Madri"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "f119",
+    "nivel": "facil",
+    "pergunta": "Qual é o contrário de \"cheio\"?",
+    "alternativas": [
+      "Pesado",
+      "Vazio",
+      "Fundo",
+      "Largo"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "f120",
+    "nivel": "facil",
+    "pergunta": "Qual é a cor da mistura de tinta vermelha com tinta branca?",
+    "alternativas": [
+      "Rosa",
+      "Roxo",
+      "Cinza",
+      "Laranja"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "m001",
+    "nivel": "medio",
+    "pergunta": "Quem pintou a Mona Lisa?",
+    "alternativas": [
+      "Van Gogh",
+      "Leonardo da Vinci",
+      "Michelangelo",
+      "Rafael"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "m002",
+    "nivel": "medio",
+    "pergunta": "Quem proclamou a Independência do Brasil?",
+    "alternativas": [
+      "Tiradentes",
+      "Dom Pedro II",
+      "Dom Pedro I",
+      "Deodoro da Fonseca"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "m003",
+    "nivel": "medio",
+    "pergunta": "Em que ano foi proclamada a Independência do Brasil?",
+    "alternativas": [
+      "1822",
+      "1889",
+      "1888",
+      "1808"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "m004",
+    "nivel": "medio",
+    "pergunta": "Em que ano foi abolida a escravidão no Brasil?",
+    "alternativas": [
+      "1822",
+      "1888",
+      "1850",
+      "1889"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "m005",
+    "nivel": "medio",
+    "pergunta": "Qual princesa assinou a Lei Áurea?",
+    "alternativas": [
+      "Princesa Isabel",
+      "Princesa Teresa Cristina",
+      "Princesa Leopoldina",
+      "Princesa Januária"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "m006",
+    "nivel": "medio",
+    "pergunta": "Quem foi o primeiro presidente do Brasil?",
+    "alternativas": [
+      "Getúlio Vargas",
+      "Floriano Peixoto",
+      "Deodoro da Fonseca",
+      "Prudente de Morais"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "m007",
+    "nivel": "medio",
+    "pergunta": "Em que ano foi proclamada a República no Brasil?",
+    "alternativas": [
+      "1822",
+      "1930",
+      "1889",
+      "1891"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "m008",
+    "nivel": "medio",
+    "pergunta": "Qual é o maior órgão do corpo humano?",
+    "alternativas": [
+      "Pele",
+      "Fígado",
+      "Pulmão",
+      "Intestino"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "m009",
+    "nivel": "medio",
+    "pergunta": "Quantos ossos tem o corpo de um adulto?",
+    "alternativas": [
+      "206",
+      "106",
+      "186",
+      "306"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "m010",
+    "nivel": "medio",
+    "pergunta": "Qual é a fórmula química da água?",
+    "alternativas": [
+      "CO₂",
+      "NaCl",
+      "H₂O",
+      "O₂"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "m011",
+    "nivel": "medio",
+    "pergunta": "Qual vitamina o corpo produz com a ajuda da luz do sol?",
+    "alternativas": [
+      "Vitamina C",
+      "Vitamina D",
+      "Vitamina A",
+      "Vitamina B12"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "m012",
+    "nivel": "medio",
+    "pergunta": "Qual planeta é conhecido como \"planeta vermelho\"?",
+    "alternativas": [
+      "Marte",
+      "Júpiter",
+      "Mercúrio",
+      "Vênus"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "m013",
+    "nivel": "medio",
+    "pergunta": "Qual é o planeta mais próximo do Sol?",
+    "alternativas": [
+      "Mercúrio",
+      "Terra",
+      "Vênus",
+      "Marte"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "m014",
+    "nivel": "medio",
+    "pergunta": "Qual é o maior rio do mundo em volume de água?",
+    "alternativas": [
+      "Nilo",
+      "Yangtzé",
+      "Mississippi",
+      "Amazonas"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "m015",
+    "nivel": "medio",
+    "pergunta": "Qual é o ponto mais alto do Brasil?",
+    "alternativas": [
+      "Pico da Bandeira",
+      "Pico das Agulhas Negras",
+      "Monte Roraima",
+      "Pico da Neblina"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "m016",
+    "nivel": "medio",
+    "pergunta": "Qual rio é chamado carinhosamente de \"Velho Chico\"?",
+    "alternativas": [
+      "São Francisco",
+      "Parnaíba",
+      "Tocantins",
+      "Paraíba do Sul"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "m017",
+    "nivel": "medio",
+    "pergunta": "Qual é a capital do Canadá?",
+    "alternativas": [
+      "Vancouver",
+      "Montreal",
+      "Toronto",
+      "Ottawa"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "m018",
+    "nivel": "medio",
+    "pergunta": "Qual é a capital da Austrália?",
+    "alternativas": [
+      "Sydney",
+      "Camberra",
+      "Perth",
+      "Melbourne"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "m019",
+    "nivel": "medio",
+    "pergunta": "Em que país ficam as pirâmides de Gizé?",
+    "alternativas": [
+      "Grécia",
+      "Egito",
+      "México",
+      "Peru"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "m020",
+    "nivel": "medio",
+    "pergunta": "Qual é a língua oficial de Angola?",
+    "alternativas": [
+      "Francês",
+      "Inglês",
+      "Espanhol",
+      "Português"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "m021",
+    "nivel": "medio",
+    "pergunta": "Quem escreveu \"Dom Casmurro\"?",
+    "alternativas": [
+      "Graciliano Ramos",
+      "Machado de Assis",
+      "José de Alencar",
+      "Jorge Amado"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "m022",
+    "nivel": "medio",
+    "pergunta": "Quem criou o \"Sítio do Picapau Amarelo\"?",
+    "alternativas": [
+      "Ziraldo",
+      "Cecília Meireles",
+      "Monteiro Lobato",
+      "Ruth Rocha"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "m023",
+    "nivel": "medio",
+    "pergunta": "Quem compôs \"Aquarela do Brasil\"?",
+    "alternativas": [
+      "Pixinguinha",
+      "Noel Rosa",
+      "Ary Barroso",
+      "Tom Jobim"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "m024",
+    "nivel": "medio",
+    "pergunta": "Qual é o maior bioma brasileiro?",
+    "alternativas": [
+      "Caatinga",
+      "Mata Atlântica",
+      "Cerrado",
+      "Amazônia"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "m025",
+    "nivel": "medio",
+    "pergunta": "Qual bioma é típico do sertão nordestino?",
+    "alternativas": [
+      "Caatinga",
+      "Pantanal",
+      "Mata Atlântica",
+      "Pampa"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "m026",
+    "nivel": "medio",
+    "pergunta": "Qual bioma brasileiro é uma grande planície que alaga na época das chuvas?",
+    "alternativas": [
+      "Pampa",
+      "Cerrado",
+      "Caatinga",
+      "Pantanal"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "m027",
+    "nivel": "medio",
+    "pergunta": "Quanto é 25% de 200?",
+    "alternativas": [
+      "75",
+      "25",
+      "50",
+      "40"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "m028",
+    "nivel": "medio",
+    "pergunta": "Quanto é 2 + 2 × 2?",
+    "alternativas": [
+      "8",
+      "6",
+      "4",
+      "10"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "m029",
+    "nivel": "medio",
+    "pergunta": "Qual é a raiz quadrada de 81?",
+    "alternativas": [
+      "8",
+      "18",
+      "9",
+      "7"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "m030",
+    "nivel": "medio",
+    "pergunta": "Quantos lados tem um hexágono?",
+    "alternativas": [
+      "8",
+      "7",
+      "5",
+      "6"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "m031",
+    "nivel": "medio",
+    "pergunta": "Quantos graus tem um ângulo reto?",
+    "alternativas": [
+      "90",
+      "180",
+      "360",
+      "45"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "m032",
+    "nivel": "medio",
+    "pergunta": "Qual palavra está escrita corretamente?",
+    "alternativas": [
+      "Excessão",
+      "Esceção",
+      "Exceção",
+      "Exseção"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "m033",
+    "nivel": "medio",
+    "pergunta": "Qual é o plural de \"cidadão\"?",
+    "alternativas": [
+      "Cidadans",
+      "Cidadões",
+      "Cidadães",
+      "Cidadãos"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "m034",
+    "nivel": "medio",
+    "pergunta": "Qual é o coletivo de peixes?",
+    "alternativas": [
+      "Alcateia",
+      "Enxame",
+      "Manada",
+      "Cardume"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "m035",
+    "nivel": "medio",
+    "pergunta": "Qual é o coletivo de abelhas?",
+    "alternativas": [
+      "Cardume",
+      "Rebanho",
+      "Enxame",
+      "Matilha"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "m036",
+    "nivel": "medio",
+    "pergunta": "Qual é um sinônimo de \"contente\"?",
+    "alternativas": [
+      "Bravo",
+      "Triste",
+      "Feliz",
+      "Cansado"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "m037",
+    "nivel": "medio",
+    "pergunta": "Em que mês se comemora o Dia das Mães no Brasil?",
+    "alternativas": [
+      "Junho",
+      "Agosto",
+      "Março",
+      "Maio"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "m038",
+    "nivel": "medio",
+    "pergunta": "Em que mês se comemora o Dia dos Pais no Brasil?",
+    "alternativas": [
+      "Julho",
+      "Agosto",
+      "Outubro",
+      "Maio"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "m039",
+    "nivel": "medio",
+    "pergunta": "Em que dia é o feriado da Proclamação da República?",
+    "alternativas": [
+      "7 de setembro",
+      "21 de abril",
+      "2 de novembro",
+      "15 de novembro"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "m040",
+    "nivel": "medio",
+    "pergunta": "Em que dia é o feriado de Finados?",
+    "alternativas": [
+      "1º de novembro",
+      "12 de outubro",
+      "2 de novembro",
+      "15 de novembro"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "m041",
+    "nivel": "medio",
+    "pergunta": "Qual santa, padroeira do Brasil, é celebrada em 12 de outubro?",
+    "alternativas": [
+      "Nossa Senhora Aparecida",
+      "Santa Bárbara",
+      "Nossa Senhora de Fátima",
+      "Santa Rita de Cássia"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "m042",
+    "nivel": "medio",
+    "pergunta": "Em que país nasceu a pizza?",
+    "alternativas": [
+      "França",
+      "Grécia",
+      "Estados Unidos",
+      "Itália"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "m043",
+    "nivel": "medio",
+    "pergunta": "O acarajé é um prato típico de qual estado?",
+    "alternativas": [
+      "Paraná",
+      "Bahia",
+      "Minas Gerais",
+      "Pará"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "m044",
+    "nivel": "medio",
+    "pergunta": "O tacacá é um prato típico de qual região do Brasil?",
+    "alternativas": [
+      "Centro-Oeste",
+      "Sul",
+      "Sudeste",
+      "Norte"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "m045",
+    "nivel": "medio",
+    "pergunta": "O que é o tucupi, usado no pato no tucupi?",
+    "alternativas": [
+      "Caldo amarelo extraído da mandioca",
+      "Um peixe de rio",
+      "Uma pimenta ardida",
+      "Uma farinha de milho"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "m046",
+    "nivel": "medio",
+    "pergunta": "A tapioca é feita a partir de qual planta?",
+    "alternativas": [
+      "Batata",
+      "Milho",
+      "Mandioca",
+      "Trigo"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "m047",
+    "nivel": "medio",
+    "pergunta": "Em que país surgiu o futebol moderno?",
+    "alternativas": [
+      "Inglaterra",
+      "Espanha",
+      "Itália",
+      "Brasil"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "m048",
+    "nivel": "medio",
+    "pergunta": "Quantos anéis tem o símbolo olímpico?",
+    "alternativas": [
+      "4",
+      "7",
+      "5",
+      "6"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "m049",
+    "nivel": "medio",
+    "pergunta": "De quanto em quanto tempo acontecem os Jogos Olímpicos de Verão?",
+    "alternativas": [
+      "4 anos",
+      "2 anos",
+      "3 anos",
+      "5 anos"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "m050",
+    "nivel": "medio",
+    "pergunta": "No basquete, quanto vale uma cesta feita de trás da linha de três?",
+    "alternativas": [
+      "2 pontos",
+      "4 pontos",
+      "1 ponto",
+      "3 pontos"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "m051",
+    "nivel": "medio",
+    "pergunta": "Em que ano o Brasil sediou uma Copa do Mundo pela primeira vez?",
+    "alternativas": [
+      "1970",
+      "2014",
+      "1958",
+      "1950"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "m052",
+    "nivel": "medio",
+    "pergunta": "Qual piloto brasileiro de Fórmula 1 morreu num acidente em 1994?",
+    "alternativas": [
+      "Rubens Barrichello",
+      "Nelson Piquet",
+      "Emerson Fittipaldi",
+      "Ayrton Senna"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "m053",
+    "nivel": "medio",
+    "pergunta": "Qual é o maior animal do mundo?",
+    "alternativas": [
+      "Tubarão-baleia",
+      "Baleia-azul",
+      "Cachalote",
+      "Elefante-africano"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "m054",
+    "nivel": "medio",
+    "pergunta": "Qual é o animal terrestre mais rápido?",
+    "alternativas": [
+      "Guepardo",
+      "Leão",
+      "Cavalo",
+      "Lobo"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "m055",
+    "nivel": "medio",
+    "pergunta": "Qual é a maior ave do mundo?",
+    "alternativas": [
+      "Ema",
+      "Avestruz",
+      "Albatroz",
+      "Condor"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "m056",
+    "nivel": "medio",
+    "pergunta": "Os golfinhos são…",
+    "alternativas": [
+      "Peixes",
+      "Mamíferos",
+      "Anfíbios",
+      "Répteis"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "m057",
+    "nivel": "medio",
+    "pergunta": "O sapo é um…",
+    "alternativas": [
+      "Réptil",
+      "Peixe",
+      "Anfíbio",
+      "Mamífero"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "m058",
+    "nivel": "medio",
+    "pergunta": "O que os animais herbívoros comem?",
+    "alternativas": [
+      "Insetos",
+      "Plantas",
+      "Carne",
+      "Peixes"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "m059",
+    "nivel": "medio",
+    "pergunta": "Que gás as plantas absorvem do ar para fazer a fotossíntese?",
+    "alternativas": [
+      "Gás carbônico",
+      "Oxigênio",
+      "Hélio",
+      "Hidrogênio"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "m060",
+    "nivel": "medio",
+    "pergunta": "Quando a água vira gelo, ela passa para qual estado físico?",
+    "alternativas": [
+      "Plasma",
+      "Gasoso",
+      "Sólido",
+      "Líquido"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "m061",
+    "nivel": "medio",
+    "pergunta": "A que temperatura a água ferve ao nível do mar?",
+    "alternativas": [
+      "50 °C",
+      "120 °C",
+      "90 °C",
+      "100 °C"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "m062",
+    "nivel": "medio",
+    "pergunta": "Para aparecer um arco-íris, é preciso…",
+    "alternativas": [
+      "Neve e nuvens",
+      "Vento e frio",
+      "Lua e neblina",
+      "Sol e gotas de chuva"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "m063",
+    "nivel": "medio",
+    "pergunta": "Qual é o maior deserto quente do mundo?",
+    "alternativas": [
+      "Atacama",
+      "Kalahari",
+      "Gobi",
+      "Saara"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "m064",
+    "nivel": "medio",
+    "pergunta": "Qual é a montanha mais alta do mundo?",
+    "alternativas": [
+      "Kilimanjaro",
+      "Everest",
+      "Aconcágua",
+      "K2"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "m065",
+    "nivel": "medio",
+    "pergunta": "Qual é a capital do Japão?",
+    "alternativas": [
+      "Seul",
+      "Quioto",
+      "Pequim",
+      "Tóquio"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "m066",
+    "nivel": "medio",
+    "pergunta": "Em que país fica o Coliseu?",
+    "alternativas": [
+      "Turquia",
+      "Espanha",
+      "Grécia",
+      "Itália"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "m067",
+    "nivel": "medio",
+    "pergunta": "Em qual cidade fica a Estátua da Liberdade?",
+    "alternativas": [
+      "Nova York",
+      "Chicago",
+      "Washington",
+      "Los Angeles"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "m068",
+    "nivel": "medio",
+    "pergunta": "Qual é a língua oficial do México?",
+    "alternativas": [
+      "Inglês",
+      "Português",
+      "Espanhol",
+      "Francês"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "m069",
+    "nivel": "medio",
+    "pergunta": "Qual oceano banha o litoral do Brasil?",
+    "alternativas": [
+      "Atlântico",
+      "Pacífico",
+      "Ártico",
+      "Índico"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "m070",
+    "nivel": "medio",
+    "pergunta": "Qual é o maior estado do Brasil em território?",
+    "alternativas": [
+      "Minas Gerais",
+      "Mato Grosso",
+      "Amazonas",
+      "Pará"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "m071",
+    "nivel": "medio",
+    "pergunta": "Qual é a capital do Amazonas?",
+    "alternativas": [
+      "Boa Vista",
+      "Manaus",
+      "Porto Velho",
+      "Belém"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "m072",
+    "nivel": "medio",
+    "pergunta": "Qual é a capital do Paraná?",
+    "alternativas": [
+      "Curitiba",
+      "Florianópolis",
+      "Londrina",
+      "Maringá"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "m073",
+    "nivel": "medio",
+    "pergunta": "Qual é a capital de Santa Catarina?",
+    "alternativas": [
+      "Blumenau",
+      "Joinville",
+      "Florianópolis",
+      "Curitiba"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "m074",
+    "nivel": "medio",
+    "pergunta": "Qual é a capital do Pará?",
+    "alternativas": [
+      "Manaus",
+      "Belém",
+      "Macapá",
+      "Santarém"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "m075",
+    "nivel": "medio",
+    "pergunta": "Em qual estado brasileiro ficam as Cataratas do Iguaçu?",
+    "alternativas": [
+      "Paraná",
+      "São Paulo",
+      "Mato Grosso do Sul",
+      "Santa Catarina"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "m076",
+    "nivel": "medio",
+    "pergunta": "Quem é lembrado no Dia da Consciência Negra, em 20 de novembro?",
+    "alternativas": [
+      "Zumbi dos Palmares",
+      "Antônio Conselheiro",
+      "Frei Caneca",
+      "Tiradentes"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "m077",
+    "nivel": "medio",
+    "pergunta": "Tiradentes participou de qual movimento?",
+    "alternativas": [
+      "Cabanagem",
+      "Inconfidência Mineira",
+      "Revolução Farroupilha",
+      "Guerra de Canudos"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "m078",
+    "nivel": "medio",
+    "pergunta": "Qual presidente criou a CLT, as leis do trabalho, em 1943?",
+    "alternativas": [
+      "Getúlio Vargas",
+      "Juscelino Kubitschek",
+      "Eurico Dutra",
+      "Jânio Quadros"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "m079",
+    "nivel": "medio",
+    "pergunta": "Qual presidente inaugurou Brasília?",
+    "alternativas": [
+      "Jânio Quadros",
+      "Juscelino Kubitschek",
+      "João Goulart",
+      "Getúlio Vargas"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "m080",
+    "nivel": "medio",
+    "pergunta": "Em que ano Brasília foi inaugurada?",
+    "alternativas": [
+      "1955",
+      "1960",
+      "1964",
+      "1950"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "m081",
+    "nivel": "medio",
+    "pergunta": "Quantos minutos dura uma partida de futebol, sem acréscimos?",
+    "alternativas": [
+      "90",
+      "100",
+      "120",
+      "80"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "m082",
+    "nivel": "medio",
+    "pergunta": "Quantos centímetros há em um metro?",
+    "alternativas": [
+      "1.000",
+      "10",
+      "100",
+      "50"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "m083",
+    "nivel": "medio",
+    "pergunta": "Quantos gramas há em um quilo?",
+    "alternativas": [
+      "500",
+      "1.000",
+      "10.000",
+      "100"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "m084",
+    "nivel": "medio",
+    "pergunta": "Quanto é 15% de 100?",
+    "alternativas": [
+      "15",
+      "10",
+      "1,5",
+      "150"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "m085",
+    "nivel": "medio",
+    "pergunta": "Se 12 ovos custam R$ 12, quanto custa cada ovo?",
+    "alternativas": [
+      "R$ 1,20",
+      "R$ 0,50",
+      "R$ 1,00",
+      "R$ 2,00"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "m086",
+    "nivel": "medio",
+    "pergunta": "Pelo Novo Acordo Ortográfico, quantas letras tem o alfabeto português?",
+    "alternativas": [
+      "28",
+      "26",
+      "24",
+      "23"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "m087",
+    "nivel": "medio",
+    "pergunta": "Qual destas palavras é um verbo?",
+    "alternativas": [
+      "Casa",
+      "Bonito",
+      "Rapidamente",
+      "Correr"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "m088",
+    "nivel": "medio",
+    "pergunta": "Qual é o aumentativo de \"casa\"?",
+    "alternativas": [
+      "Casebre",
+      "Casarão",
+      "Caseiro",
+      "Casinha"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "m089",
+    "nivel": "medio",
+    "pergunta": "Que sinal de pontuação termina uma pergunta?",
+    "alternativas": [
+      "Vírgula",
+      "Ponto de exclamação",
+      "Ponto final",
+      "Ponto de interrogação"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "m090",
+    "nivel": "medio",
+    "pergunta": "Quem é chamado de \"Pai da Aviação\" no Brasil?",
+    "alternativas": [
+      "Carlos Chagas",
+      "Oswaldo Cruz",
+      "Santos Dumont",
+      "Rui Barbosa"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "m091",
+    "nivel": "medio",
+    "pergunta": "Quem formulou a teoria da relatividade?",
+    "alternativas": [
+      "Isaac Newton",
+      "Albert Einstein",
+      "Galileu Galilei",
+      "Charles Darwin"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "m092",
+    "nivel": "medio",
+    "pergunta": "Quem propôs a teoria da evolução por seleção natural?",
+    "alternativas": [
+      "Gregor Mendel",
+      "Isaac Newton",
+      "Charles Darwin",
+      "Louis Pasteur"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "m093",
+    "nivel": "medio",
+    "pergunta": "Qual cientista criou a vacina contra a raiva?",
+    "alternativas": [
+      "Louis Pasteur",
+      "Alexander Fleming",
+      "Oswaldo Cruz",
+      "Edward Jenner"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "m094",
+    "nivel": "medio",
+    "pergunta": "Quantos dentes tem um adulto com a dentição completa?",
+    "alternativas": [
+      "32",
+      "30",
+      "36",
+      "28"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "m095",
+    "nivel": "medio",
+    "pergunta": "Em que parte do corpo fica o fêmur?",
+    "alternativas": [
+      "Costas",
+      "Coxa",
+      "Cabeça",
+      "Braço"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "m096",
+    "nivel": "medio",
+    "pergunta": "Qual órgão produz a bile?",
+    "alternativas": [
+      "Pâncreas",
+      "Vesícula biliar",
+      "Estômago",
+      "Fígado"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "m097",
+    "nivel": "medio",
+    "pergunta": "Qual festa religiosa de Belém reúne uma enorme procissão em outubro?",
+    "alternativas": [
+      "Festa do Divino",
+      "Festa de Iemanjá",
+      "Círio de Nazaré",
+      "Lavagem do Bonfim"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "m098",
+    "nivel": "medio",
+    "pergunta": "O Festival de Parintins é a disputa entre quais bois-bumbás?",
+    "alternativas": [
+      "Brilhante e Corisco",
+      "Estrela e Mimoso",
+      "Garantido e Caprichoso",
+      "Malhado e Pintado"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "m099",
+    "nivel": "medio",
+    "pergunta": "Qual instrumento do samba é tocado esfregando uma vareta por dentro?",
+    "alternativas": [
+      "Pandeiro",
+      "Tamborim",
+      "Agogô",
+      "Cuíca"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "m100",
+    "nivel": "medio",
+    "pergunta": "Qual escritor criou a personagem Gabriela, cravo e canela?",
+    "alternativas": [
+      "Machado de Assis",
+      "Jorge Amado",
+      "Rachel de Queiroz",
+      "Erico Verissimo"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "d001",
+    "nivel": "dificil",
+    "pergunta": "Qual tipo sanguíneo é chamado de \"doador universal\"?",
+    "alternativas": [
+      "AB positivo",
+      "O negativo",
+      "B negativo",
+      "A positivo"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "d002",
+    "nivel": "dificil",
+    "pergunta": "Qual é a capital da Turquia?",
+    "alternativas": [
+      "Esmirna",
+      "Istambul",
+      "Ancara",
+      "Bursa"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "d003",
+    "nivel": "dificil",
+    "pergunta": "Qual é o menor país do mundo?",
+    "alternativas": [
+      "San Marino",
+      "Mônaco",
+      "Liechtenstein",
+      "Vaticano"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "d004",
+    "nivel": "dificil",
+    "pergunta": "Qual metal fica líquido na temperatura ambiente?",
+    "alternativas": [
+      "Alumínio",
+      "Estanho",
+      "Chumbo",
+      "Mercúrio"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "d005",
+    "nivel": "dificil",
+    "pergunta": "Qual é o símbolo químico do ouro?",
+    "alternativas": [
+      "Go",
+      "Au",
+      "Or",
+      "Ag"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "d006",
+    "nivel": "dificil",
+    "pergunta": "Qual é o símbolo químico do ferro?",
+    "alternativas": [
+      "F",
+      "Ir",
+      "Fr",
+      "Fe"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "d007",
+    "nivel": "dificil",
+    "pergunta": "Quantos cromossomos tem uma célula humana comum?",
+    "alternativas": [
+      "46",
+      "44",
+      "23",
+      "48"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "d008",
+    "nivel": "dificil",
+    "pergunta": "Qual é o osso mais longo do corpo humano?",
+    "alternativas": [
+      "Fêmur",
+      "Rádio",
+      "Úmero",
+      "Tíbia"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "d009",
+    "nivel": "dificil",
+    "pergunta": "Qual é o menor osso do corpo humano?",
+    "alternativas": [
+      "Martelo",
+      "Estribo",
+      "Falange",
+      "Bigorna"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "d010",
+    "nivel": "dificil",
+    "pergunta": "Qual órgão produz a insulina?",
+    "alternativas": [
+      "Tireoide",
+      "Pâncreas",
+      "Fígado",
+      "Baço"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "d011",
+    "nivel": "dificil",
+    "pergunta": "Qual foi a primeira capital do Brasil?",
+    "alternativas": [
+      "São Vicente",
+      "Recife",
+      "Salvador",
+      "Rio de Janeiro"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "d012",
+    "nivel": "dificil",
+    "pergunta": "Qual tratado dividiu as terras entre Portugal e Espanha em 1494?",
+    "alternativas": [
+      "Tratado de Madri",
+      "Tratado de Versalhes",
+      "Tratado de Utrecht",
+      "Tratado de Tordesilhas"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "d013",
+    "nivel": "dificil",
+    "pergunta": "Quem foi o último imperador do Brasil?",
+    "alternativas": [
+      "Dom Pedro II",
+      "Dom João VI",
+      "Dom Pedro I",
+      "Dom Miguel"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "d014",
+    "nivel": "dificil",
+    "pergunta": "Em que ano a família real portuguesa chegou ao Brasil?",
+    "alternativas": [
+      "1808",
+      "1815",
+      "1789",
+      "1822"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "d015",
+    "nivel": "dificil",
+    "pergunta": "A Revolução Farroupilha aconteceu principalmente em qual estado?",
+    "alternativas": [
+      "Pernambuco",
+      "Minas Gerais",
+      "Bahia",
+      "Rio Grande do Sul"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "d016",
+    "nivel": "dificil",
+    "pergunta": "Qual conflito na Bahia foi liderado por Antônio Conselheiro?",
+    "alternativas": [
+      "Balaiada",
+      "Guerra do Contestado",
+      "Guerra de Canudos",
+      "Sabinada"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "d017",
+    "nivel": "dificil",
+    "pergunta": "Contra qual país lutou a Tríplice Aliança (Brasil, Argentina e Uruguai)?",
+    "alternativas": [
+      "Paraguai",
+      "Chile",
+      "Bolívia",
+      "Peru"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "d018",
+    "nivel": "dificil",
+    "pergunta": "Quem escreveu \"Os Lusíadas\"?",
+    "alternativas": [
+      "Eça de Queirós",
+      "Fernando Pessoa",
+      "José Saramago",
+      "Luís de Camões"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "d019",
+    "nivel": "dificil",
+    "pergunta": "Quem escreveu \"Grande Sertão: Veredas\"?",
+    "alternativas": [
+      "Jorge Amado",
+      "Euclides da Cunha",
+      "Guimarães Rosa",
+      "Graciliano Ramos"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "d020",
+    "nivel": "dificil",
+    "pergunta": "Quem escreveu \"Vidas Secas\"?",
+    "alternativas": [
+      "Guimarães Rosa",
+      "José Lins do Rego",
+      "Graciliano Ramos",
+      "Rachel de Queiroz"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "d021",
+    "nivel": "dificil",
+    "pergunta": "Quem escreveu \"Os Sertões\"?",
+    "alternativas": [
+      "Euclides da Cunha",
+      "Guimarães Rosa",
+      "Lima Barreto",
+      "Aluísio Azevedo"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "d022",
+    "nivel": "dificil",
+    "pergunta": "Qual poeta escreveu \"No meio do caminho tinha uma pedra\"?",
+    "alternativas": [
+      "Manuel Bandeira",
+      "Mário Quintana",
+      "Vinicius de Moraes",
+      "Carlos Drummond de Andrade"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "d023",
+    "nivel": "dificil",
+    "pergunta": "Quem pintou o quadro \"Abaporu\"?",
+    "alternativas": [
+      "Candido Portinari",
+      "Tarsila do Amaral",
+      "Di Cavalcanti",
+      "Anita Malfatti"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "d024",
+    "nivel": "dificil",
+    "pergunta": "Quem pintou \"Guernica\"?",
+    "alternativas": [
+      "Francisco de Goya",
+      "Joan Miró",
+      "Salvador Dalí",
+      "Pablo Picasso"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "d025",
+    "nivel": "dificil",
+    "pergunta": "Quem compôs a Nona Sinfonia, com o \"Hino à Alegria\"?",
+    "alternativas": [
+      "Beethoven",
+      "Mozart",
+      "Chopin",
+      "Bach"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "d026",
+    "nivel": "dificil",
+    "pergunta": "Qual compositor brasileiro criou as \"Bachianas Brasileiras\"?",
+    "alternativas": [
+      "Carlos Gomes",
+      "Chiquinha Gonzaga",
+      "Tom Jobim",
+      "Heitor Villa-Lobos"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "d027",
+    "nivel": "dificil",
+    "pergunta": "Quem compôs a ópera \"O Guarani\"?",
+    "alternativas": [
+      "Alberto Nepomuceno",
+      "Heitor Villa-Lobos",
+      "Carlos Gomes",
+      "Ernesto Nazareth"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "d028",
+    "nivel": "dificil",
+    "pergunta": "Em que ano o homem pisou na Lua pela primeira vez?",
+    "alternativas": [
+      "1965",
+      "1972",
+      "1961",
+      "1969"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "d029",
+    "nivel": "dificil",
+    "pergunta": "Quem foi o primeiro ser humano a ir ao espaço?",
+    "alternativas": [
+      "Buzz Aldrin",
+      "Yuri Gagarin",
+      "Neil Armstrong",
+      "John Glenn"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "d030",
+    "nivel": "dificil",
+    "pergunta": "Em que ano caiu o Muro de Berlim?",
+    "alternativas": [
+      "1991",
+      "1989",
+      "1985",
+      "1961"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "d031",
+    "nivel": "dificil",
+    "pergunta": "Em que ano começou a Primeira Guerra Mundial?",
+    "alternativas": [
+      "1905",
+      "1914",
+      "1918",
+      "1939"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "d032",
+    "nivel": "dificil",
+    "pergunta": "Em que ano terminou a Segunda Guerra Mundial?",
+    "alternativas": [
+      "1944",
+      "1945",
+      "1939",
+      "1950"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "d033",
+    "nivel": "dificil",
+    "pergunta": "Qual navio afundou em 1912 depois de bater num iceberg?",
+    "alternativas": [
+      "Lusitania",
+      "Britannic",
+      "Titanic",
+      "Queen Mary"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "d034",
+    "nivel": "dificil",
+    "pergunta": "Qual é o maior país do mundo em território?",
+    "alternativas": [
+      "Rússia",
+      "China",
+      "Canadá",
+      "Estados Unidos"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "d035",
+    "nivel": "dificil",
+    "pergunta": "Qual é a capital do Egito?",
+    "alternativas": [
+      "Gizé",
+      "Luxor",
+      "Cairo",
+      "Alexandria"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "d036",
+    "nivel": "dificil",
+    "pergunta": "Qual é a capital da Índia?",
+    "alternativas": [
+      "Bangalore",
+      "Mumbai",
+      "Nova Délhi",
+      "Calcutá"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "d037",
+    "nivel": "dificil",
+    "pergunta": "Wellington é a capital de qual país?",
+    "alternativas": [
+      "Canadá",
+      "Irlanda",
+      "Nova Zelândia",
+      "Austrália"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "d038",
+    "nivel": "dificil",
+    "pergunta": "Qual é a unidade de medida da corrente elétrica?",
+    "alternativas": [
+      "Watt",
+      "Ampere",
+      "Ohm",
+      "Volt"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "d039",
+    "nivel": "dificil",
+    "pergunta": "Qual é a velocidade aproximada da luz?",
+    "alternativas": [
+      "300 mil km por segundo",
+      "3 milhões de km por segundo",
+      "3 mil km por segundo",
+      "30 mil km por segundo"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "d040",
+    "nivel": "dificil",
+    "pergunta": "Desde 2006, quantos planetas tem oficialmente o Sistema Solar?",
+    "alternativas": [
+      "9",
+      "7",
+      "10",
+      "8"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "d041",
+    "nivel": "dificil",
+    "pergunta": "Qual planeta tem os anéis mais visíveis?",
+    "alternativas": [
+      "Saturno",
+      "Júpiter",
+      "Urano",
+      "Netuno"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "d042",
+    "nivel": "dificil",
+    "pergunta": "Quanto é 2 elevado a 10?",
+    "alternativas": [
+      "2.048",
+      "1.000",
+      "1.024",
+      "512"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "d043",
+    "nivel": "dificil",
+    "pergunta": "Qual é o valor aproximado do número pi?",
+    "alternativas": [
+      "3,14",
+      "1,61",
+      "3,41",
+      "2,71"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "d044",
+    "nivel": "dificil",
+    "pergunta": "Quanto é 13 × 13?",
+    "alternativas": [
+      "169",
+      "159",
+      "196",
+      "139"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "d045",
+    "nivel": "dificil",
+    "pergunta": "Qual número romano representa 50?",
+    "alternativas": [
+      "X",
+      "C",
+      "D",
+      "L"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "d046",
+    "nivel": "dificil",
+    "pergunta": "Quanto vale o número romano XC?",
+    "alternativas": [
+      "60",
+      "90",
+      "40",
+      "110"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "d047",
+    "nivel": "dificil",
+    "pergunta": "Quantos dias tem um ano bissexto?",
+    "alternativas": [
+      "367",
+      "365",
+      "366",
+      "364"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "d048",
+    "nivel": "dificil",
+    "pergunta": "Qual destas palavras é proparoxítona?",
+    "alternativas": [
+      "Cadeira",
+      "Lâmpada",
+      "Café",
+      "Animal"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "d049",
+    "nivel": "dificil",
+    "pergunta": "Qual é o plural de \"qualquer\"?",
+    "alternativas": [
+      "Qualqueres",
+      "Quaisqueres",
+      "Qualquers",
+      "Quaisquer"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "d050",
+    "nivel": "dificil",
+    "pergunta": "Qual frase está correta pela norma culta?",
+    "alternativas": [
+      "Fazem dois anos que ele viajou.",
+      "Fazem dois anos que ele viajaram.",
+      "Faz dois anos que ele viajaram.",
+      "Faz dois anos que ele viajou."
+    ],
+    "correta": 3
+  },
+  {
+    "id": "d051",
+    "nivel": "dificil",
+    "pergunta": "Em qual esporte existem as jogadas chamadas \"strike\" e \"spare\"?",
+    "alternativas": [
+      "Boliche",
+      "Críquete",
+      "Tênis",
+      "Golfe"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "d052",
+    "nivel": "dificil",
+    "pergunta": "Em qual esporte se disputa o torneio de Wimbledon?",
+    "alternativas": [
+      "Golfe",
+      "Críquete",
+      "Tênis",
+      "Polo"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "d053",
+    "nivel": "dificil",
+    "pergunta": "Qual país sediou a primeira Copa do Mundo de futebol, em 1930?",
+    "alternativas": [
+      "França",
+      "Uruguai",
+      "Itália",
+      "Brasil"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "d054",
+    "nivel": "dificil",
+    "pergunta": "Quantas vezes Gustavo Kuerten, o Guga, venceu o torneio de Roland Garros?",
+    "alternativas": [
+      "4",
+      "2",
+      "3",
+      "1"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "d055",
+    "nivel": "dificil",
+    "pergunta": "O que significa a sigla ONU?",
+    "alternativas": [
+      "Organização dos Novos Unidos",
+      "Organização Nacional Unificada",
+      "Organização das Nações Unidas",
+      "Ordem das Nações Unidas"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "d056",
+    "nivel": "dificil",
+    "pergunta": "Qual é a capital de estado mais ao sul do Brasil?",
+    "alternativas": [
+      "Campo Grande",
+      "Porto Alegre",
+      "Curitiba",
+      "Florianópolis"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "d057",
+    "nivel": "dificil",
+    "pergunta": "O arquipélago de Fernando de Noronha pertence a qual estado?",
+    "alternativas": [
+      "Pernambuco",
+      "Rio Grande do Norte",
+      "Ceará",
+      "Paraíba"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "d058",
+    "nivel": "dificil",
+    "pergunta": "Qual destes países NÃO faz fronteira com o Brasil?",
+    "alternativas": [
+      "Chile",
+      "Colômbia",
+      "Peru",
+      "Bolívia"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "d059",
+    "nivel": "dificil",
+    "pergunta": "Qual órgão é atacado pela hepatite?",
+    "alternativas": [
+      "Pulmão",
+      "Rim",
+      "Fígado",
+      "Coração"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "d060",
+    "nivel": "dificil",
+    "pergunta": "A falta de qual vitamina causa o escorbuto?",
+    "alternativas": [
+      "Vitamina C",
+      "Vitamina A",
+      "Vitamina D",
+      "Vitamina K"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "d061",
+    "nivel": "dificil",
+    "pergunta": "Qual pigmento dá cor à pele humana?",
+    "alternativas": [
+      "Clorofila",
+      "Melanina",
+      "Queratina",
+      "Caroteno"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "d062",
+    "nivel": "dificil",
+    "pergunta": "Qual parte da célula produz a maior parte da sua energia?",
+    "alternativas": [
+      "Núcleo",
+      "Lisossomo",
+      "Mitocôndria",
+      "Ribossomo"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "d063",
+    "nivel": "dificil",
+    "pergunta": "Como as baleias respiram?",
+    "alternativas": [
+      "Com brânquias",
+      "Pela bexiga natatória",
+      "Pela pele",
+      "Com pulmões"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "d064",
+    "nivel": "dificil",
+    "pergunta": "Quantos corações tem um polvo?",
+    "alternativas": [
+      "3",
+      "2",
+      "1",
+      "4"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "d065",
+    "nivel": "dificil",
+    "pergunta": "Qual é o maior felino das Américas?",
+    "alternativas": [
+      "Onça-pintada",
+      "Puma",
+      "Jaguatirica",
+      "Gato-do-mato"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "d066",
+    "nivel": "dificil",
+    "pergunta": "O mico-leão-dourado vive em qual bioma brasileiro?",
+    "alternativas": [
+      "Pantanal",
+      "Cerrado",
+      "Amazônia",
+      "Mata Atlântica"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "d067",
+    "nivel": "dificil",
+    "pergunta": "Qual destes países tem o português como língua oficial?",
+    "alternativas": [
+      "Marrocos",
+      "Moçambique",
+      "Senegal",
+      "Quênia"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "d068",
+    "nivel": "dificil",
+    "pergunta": "O que a escala Richter mede?",
+    "alternativas": [
+      "A temperatura",
+      "A força dos terremotos",
+      "A velocidade dos ventos",
+      "A quantidade de chuva"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "d069",
+    "nivel": "dificil",
+    "pergunta": "Em que país nasceu o cientista Isaac Newton?",
+    "alternativas": [
+      "França",
+      "Inglaterra",
+      "Alemanha",
+      "Itália"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "d070",
+    "nivel": "dificil",
+    "pergunta": "Qual cidade japonesa recebeu a primeira bomba atômica, em 1945?",
+    "alternativas": [
+      "Osaka",
+      "Nagasaki",
+      "Tóquio",
+      "Hiroshima"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "x001",
+    "nivel": "milhao",
+    "pergunta": "Quem escreveu a letra do Hino Nacional Brasileiro?",
+    "alternativas": [
+      "Olavo Bilac",
+      "Castro Alves",
+      "Joaquim Osório Duque-Estrada",
+      "Carlos Gomes"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "x002",
+    "nivel": "milhao",
+    "pergunta": "Em que ano foi promulgada a Constituição chamada de \"Constituição Cidadã\"?",
+    "alternativas": [
+      "1967",
+      "1985",
+      "1991",
+      "1988"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "x003",
+    "nivel": "milhao",
+    "pergunta": "Qual elemento químico tem o símbolo K?",
+    "alternativas": [
+      "Cálcio",
+      "Criptônio",
+      "Potássio",
+      "Carbono"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "x004",
+    "nivel": "milhao",
+    "pergunta": "Qual gás existe em maior quantidade no ar que respiramos?",
+    "alternativas": [
+      "Argônio",
+      "Nitrogênio",
+      "Oxigênio",
+      "Gás carbônico"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "x005",
+    "nivel": "milhao",
+    "pergunta": "Qual estreito separa a Europa da África?",
+    "alternativas": [
+      "Estreito de Magalhães",
+      "Estreito de Bósforo",
+      "Estreito de Dardanelos",
+      "Estreito de Gibraltar"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "x006",
+    "nivel": "milhao",
+    "pergunta": "Quem celebrou a primeira missa no Brasil, em 1500?",
+    "alternativas": [
+      "Padre José de Anchieta",
+      "Padre Antônio Vieira",
+      "Padre Manuel da Nóbrega",
+      "Frei Henrique de Coimbra"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "x007",
+    "nivel": "milhao",
+    "pergunta": "Quais jesuítas participaram da fundação de São Paulo, em 1554?",
+    "alternativas": [
+      "Diogo Feijó e Frei Vicente",
+      "Frei Henrique e Bartolomeu de Gusmão",
+      "José de Anchieta e Manuel da Nóbrega",
+      "Antônio Vieira e Frei Caneca"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "x008",
+    "nivel": "milhao",
+    "pergunta": "Quem fundou a cidade do Rio de Janeiro, em 1565?",
+    "alternativas": [
+      "Mem de Sá",
+      "Estácio de Sá",
+      "Duarte Coelho",
+      "Tomé de Sousa"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "x009",
+    "nivel": "milhao",
+    "pergunta": "Quem foi o primeiro governador-geral do Brasil?",
+    "alternativas": [
+      "Martim Afonso de Sousa",
+      "Tomé de Sousa",
+      "Duarte da Costa",
+      "Mem de Sá"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "x010",
+    "nivel": "milhao",
+    "pergunta": "Qual é a maior ilha do mundo?",
+    "alternativas": [
+      "Bornéu",
+      "Madagascar",
+      "Nova Guiné",
+      "Groenlândia"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "x011",
+    "nivel": "milhao",
+    "pergunta": "Qual é o lago mais profundo do mundo?",
+    "alternativas": [
+      "Lago Vitória",
+      "Lago Titicaca",
+      "Lago Baikal",
+      "Lago Tanganica"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "x012",
+    "nivel": "milhao",
+    "pergunta": "Qual é a capital da Mongólia?",
+    "alternativas": [
+      "Bishkek",
+      "Tashkent",
+      "Ulan Bator",
+      "Duchambé"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "x013",
+    "nivel": "milhao",
+    "pergunta": "Em que ano foi assinada a Lei do Ventre Livre?",
+    "alternativas": [
+      "1871",
+      "1888",
+      "1885",
+      "1850"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "x014",
+    "nivel": "milhao",
+    "pergunta": "Quem escreveu \"O Cortiço\"?",
+    "alternativas": [
+      "Aluísio Azevedo",
+      "Raul Pompeia",
+      "Lima Barreto",
+      "Machado de Assis"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "x015",
+    "nivel": "milhao",
+    "pergunta": "Quem escreveu \"Macunaíma\"?",
+    "alternativas": [
+      "Oswald de Andrade",
+      "Manuel Bandeira",
+      "Mário de Andrade",
+      "Menotti del Picchia"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "x016",
+    "nivel": "milhao",
+    "pergunta": "Em que ano aconteceu a Semana de Arte Moderna, em São Paulo?",
+    "alternativas": [
+      "1945",
+      "1930",
+      "1912",
+      "1922"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "x017",
+    "nivel": "milhao",
+    "pergunta": "Em qual planeta um dia dura mais do que um ano?",
+    "alternativas": [
+      "Mercúrio",
+      "Vênus",
+      "Marte",
+      "Netuno"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "x018",
+    "nivel": "milhao",
+    "pergunta": "Qual filósofo grego foi condenado a beber cicuta?",
+    "alternativas": [
+      "Sócrates",
+      "Aristóteles",
+      "Diógenes",
+      "Platão"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "x019",
+    "nivel": "milhao",
+    "pergunta": "Quem escreveu \"Dom Quixote\"?",
+    "alternativas": [
+      "Miguel de Cervantes",
+      "Gabriel García Márquez",
+      "Lope de Vega",
+      "Jorge Luis Borges"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "x020",
+    "nivel": "milhao",
+    "pergunta": "Em que ano caiu o Império Romano do Ocidente?",
+    "alternativas": [
+      "800",
+      "1453",
+      "476",
+      "395"
+    ],
+    "correta": 2
+  },
+  {
+    "id": "x021",
+    "nivel": "milhao",
+    "pergunta": "Qual cidade foi a capital do Brasil de 1763 a 1960?",
+    "alternativas": [
+      "São Paulo",
+      "Rio de Janeiro",
+      "Petrópolis",
+      "Salvador"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "x022",
+    "nivel": "milhao",
+    "pergunta": "Qual navegador comandou a primeira expedição a dar a volta ao mundo?",
+    "alternativas": [
+      "Vasco da Gama",
+      "Fernão de Magalhães",
+      "Bartolomeu Dias",
+      "Cristóvão Colombo"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "x023",
+    "nivel": "milhao",
+    "pergunta": "Qual hormônio é produzido pela glândula tireoide?",
+    "alternativas": [
+      "Adrenalina",
+      "Tiroxina",
+      "Insulina",
+      "Cortisol"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "x024",
+    "nivel": "milhao",
+    "pergunta": "A antiga cidade de Petra, esculpida na rocha, fica em qual país?",
+    "alternativas": [
+      "Jordânia",
+      "Egito",
+      "Síria",
+      "Líbano"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "x025",
+    "nivel": "milhao",
+    "pergunta": "Quem pintou o quadro \"Retirantes\", de 1944?",
+    "alternativas": [
+      "Lasar Segall",
+      "Candido Portinari",
+      "Tarsila do Amaral",
+      "Di Cavalcanti"
+    ],
+    "correta": 1
+  },
+  {
+    "id": "x026",
+    "nivel": "milhao",
+    "pergunta": "Em que ano Santos Dumont voou com o 14-Bis em Paris?",
+    "alternativas": [
+      "1906",
+      "1910",
+      "1903",
+      "1901"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "x027",
+    "nivel": "milhao",
+    "pergunta": "Qual é o nome do processo em que a célula se divide em duas iguais?",
+    "alternativas": [
+      "Mitose",
+      "Osmose",
+      "Fotossíntese",
+      "Meiose"
+    ],
+    "correta": 0
+  },
+  {
+    "id": "x028",
+    "nivel": "milhao",
+    "pergunta": "Qual é o único número primo par?",
+    "alternativas": [
+      "6",
+      "4",
+      "0",
+      "2"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "x029",
+    "nivel": "milhao",
+    "pergunta": "Quantos lados tem um dodecágono?",
+    "alternativas": [
+      "11",
+      "10",
+      "20",
+      "12"
+    ],
+    "correta": 3
+  },
+  {
+    "id": "x030",
+    "nivel": "milhao",
+    "pergunta": "Qual cientista polonesa ganhou dois prêmios Nobel, em Física e em Química?",
+    "alternativas": [
+      "Marie Curie",
+      "Lise Meitner",
+      "Rosalind Franklin",
+      "Ada Lovelace"
+    ],
+    "correta": 0
+  }
+]
