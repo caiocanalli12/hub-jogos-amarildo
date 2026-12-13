@@ -1,11 +1,10 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
 import { AnimatePresence, LayoutGroup, motion, useReducedMotion } from 'motion/react';
-import confetti from 'canvas-confetti';
 import { GameShell } from '../../components/GameShell';
 import { BigButton } from '../../components/BigButton';
 import { StatusBar, type TomStatus } from '../../components/StatusBar';
 import { Modal } from '../../components/Modal';
+import { ResultOverlay } from '../../components/ResultOverlay';
 import {
   RODADAS,
   TOTAL_MALETAS,
@@ -30,17 +29,6 @@ import styles from './TopaOuNaoTopa.module.css';
 const REVELA_MS = 750;
 const ESPERA_BANCA_MS = 1100;
 const TOCANDO_MS = 1600;
-
-const CORES_CONFETE = ['#2828BC', '#0063C8', '#C0D6FA', '#ED7933', '#F7F1E3'];
-
-function festa() {
-  const base = { colors: CORES_CONFETE, zIndex: 2000, disableForReducedMotion: true } as const;
-  confetti({ ...base, particleCount: 160, spread: 110, startVelocity: 48, origin: { y: 0.6 } });
-  window.setTimeout(() => {
-    confetti({ ...base, particleCount: 60, angle: 60, spread: 70, origin: { x: 0, y: 0.7 } });
-    confetti({ ...base, particleCount: 60, angle: 120, spread: 70, origin: { x: 1, y: 0.7 } });
-  }, 350);
-}
 
 /* ----------------------------- Maleta ----------------------------- */
 interface MaletaProps {
@@ -177,7 +165,6 @@ function PainelValores({ valores, revelados, lado }: { valores: readonly number[
 /* ============================================================================ */
 
 export default function TopaOuNaoTopa() {
-  const navigate = useNavigate();
   const reduzir = useReducedMotion();
   const [estado, setEstado] = useState<Estado>(() => novoJogo());
   const [revelando, setRevelando] = useState<number | null>(null);
@@ -247,7 +234,6 @@ export default function TopaOuNaoTopa() {
     if (!e) return;
     setBancaAberta(false);
     setEstado(e);
-    festa();
     abrirFim();
   };
 
@@ -262,8 +248,6 @@ export default function TopaOuNaoTopa() {
     const e = decidirTroca(estado, trocar);
     if (!e || !e.fim) return;
     setEstado(e);
-    const f = e.fim;
-    if (f.tipo !== 'topou' && f.premio >= Math.max(f.valorDaMinha, f.valorDaOutra)) depois(1300, festa);
     abrirFim();
   };
 
@@ -290,9 +274,9 @@ export default function TopaOuNaoTopa() {
   /* ----------------------------- Fim ----------------------------- */
   let tituloFim = '';
   let fraseFim = '';
+  let ganhouDaBanca = false;
   if (fim) {
-    const ganhouDaBanca =
-      fim.tipo === 'topou' ? fim.premio >= fim.valorDaMinha : fim.premio >= Math.max(fim.valorDaMinha, fim.valorDaOutra);
+    ganhouDaBanca = fim.tipo === 'topou' ? fim.premio >= fim.valorDaMinha : fim.premio >= Math.max(fim.valorDaMinha, fim.valorDaOutra);
     tituloFim =
       fim.tipo === 'topou' ? 'Você topou, Amarildo!' : ganhouDaBanca ? 'Você venceu, Amarildo!' : 'Não foi dessa vez! Bora a revanche?';
     if (fim.tipo === 'topou')
@@ -448,78 +432,69 @@ export default function TopaOuNaoTopa() {
       </Modal>
 
       {/* ----------- Fim ----------- */}
-      <Modal
-        aberto={mostrarFim && !!fim}
-        titulo={tituloFim}
-        largura={780}
-        acoes={
-          <>
-            <BigButton variante="destaque" tamanho="grande" onClick={reiniciar} data-autofoco>
-              Jogar de novo
-            </BigButton>
-            <BigButton variante="primaria" tamanho="grande" onClick={() => navigate('/')}>
-              Voltar ao início
-            </BigButton>
-          </>
-        }
-      >
-        {fim && (
-          <div className={styles.fim}>
-            <span className={styles.leva}>{fim.tipo === 'topou' ? 'Você topou e leva' : 'Você leva'}</span>
-            <motion.strong
-              className={styles.premio}
-              initial={reduzir ? false : { scale: 0.5, opacity: 0 }}
-              animate={{ scale: 1, opacity: 1 }}
-              transition={{ delay: 0.15, duration: 0.45, ease: [0.34, 1.56, 0.64, 1] }}
-            >
-              {formatarReais(fim.premio)}
-            </motion.strong>
+      <ResultOverlay
+        resultado={mostrarFim && fim ? (fim.tipo === 'topou' || ganhouDaBanca ? 'vitoria' : 'derrota') : null}
+        tituloPersonalizado={tituloFim}
+        aoJogarDeNovo={reiniciar}
+        detalhe={
+          fim && (
+            <div className={styles.fim}>
+              <span className={styles.leva}>{fim.tipo === 'topou' ? 'Você topou e leva' : 'Você leva'}</span>
+              <motion.strong
+                className={styles.premio}
+                initial={reduzir ? false : { scale: 0.5, opacity: 0 }}
+                animate={{ scale: 1, opacity: 1 }}
+                transition={{ delay: 0.15, duration: 0.45, ease: [0.34, 1.56, 0.64, 1] }}
+              >
+                {formatarReais(fim.premio)}
+              </motion.strong>
 
-            {fim.tipo === 'topou' ? (
-              <>
-                {passoFim >= 1 && (
-                  <motion.p className={styles.revela} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}>
-                    Na sua maleta tinha:{' '}
-                    <strong className={ehValorAlto(fim.valorDaMinha) ? styles.txtAlto : styles.txtBaixo}>
-                      {formatarReais(fim.valorDaMinha)}
-                    </strong>
-                  </motion.p>
-                )}
-                {passoFim >= 2 && simulacao && (
-                  <motion.p className={styles.simulacao} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}>
-                    Se você tivesse continuado…{' '}
-                    {simulacao.tipo === 'proposta'
-                      ? `a próxima proposta seria de ${formatarReais(simulacao.valor)}.`
-                      : `e ficado com a sua maleta, levaria ${formatarReais(simulacao.valor)}.`}
-                  </motion.p>
-                )}
-              </>
-            ) : (
-              passoFim >= 1 && (
-                <motion.div className={styles.duas} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}>
-                  <div className={styles.abertaFinal}>
-                    <span>Sua maleta (nº {minha})</span>
-                    <strong className={ehValorAlto(fim.valorDaMinha) ? styles.txtAlto : styles.txtBaixo}>
-                      {formatarReais(fim.valorDaMinha)}
-                    </strong>
-                  </div>
-                  <div className={styles.abertaFinal}>
-                    <span>A outra (nº {fim.outra})</span>
-                    <strong className={ehValorAlto(fim.valorDaOutra) ? styles.txtAlto : styles.txtBaixo}>
-                      {formatarReais(fim.valorDaOutra)}
-                    </strong>
-                  </div>
-                </motion.div>
-              )
-            )}
-            {passoFim >= 2 && (
-              <motion.p className={styles.frase} initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
-                {fraseFim}
-              </motion.p>
-            )}
-          </div>
-        )}
-      </Modal>
+              {fim.tipo === 'topou' ? (
+                <>
+                  {passoFim >= 1 && (
+                    <motion.p className={styles.revela} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}>
+                      Na sua maleta tinha:{' '}
+                      <strong className={ehValorAlto(fim.valorDaMinha) ? styles.txtAlto : styles.txtBaixo}>
+                        {formatarReais(fim.valorDaMinha)}
+                      </strong>
+                    </motion.p>
+                  )}
+                  {passoFim >= 2 && simulacao && (
+                    <motion.p className={styles.simulacao} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}>
+                      Se você tivesse continuado…{' '}
+                      {simulacao.tipo === 'proposta'
+                        ? `a próxima proposta seria de ${formatarReais(simulacao.valor)}.`
+                        : `e ficado com a sua maleta, levaria ${formatarReais(simulacao.valor)}.`}
+                    </motion.p>
+                  )}
+                </>
+              ) : (
+                passoFim >= 1 && (
+                  <motion.div className={styles.duas} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}>
+                    <div className={styles.abertaFinal}>
+                      <span>Sua maleta (nº {minha})</span>
+                      <strong className={ehValorAlto(fim.valorDaMinha) ? styles.txtAlto : styles.txtBaixo}>
+                        {formatarReais(fim.valorDaMinha)}
+                      </strong>
+                    </div>
+                    <div className={styles.abertaFinal}>
+                      <span>A outra (nº {fim.outra})</span>
+                      <strong className={ehValorAlto(fim.valorDaOutra) ? styles.txtAlto : styles.txtBaixo}>
+                        {formatarReais(fim.valorDaOutra)}
+                      </strong>
+                    </div>
+                  </motion.div>
+                )
+              )}
+              {passoFim >= 2 && (
+                <motion.p className={styles.frase} initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
+                  {fraseFim}
+                </motion.p>
+              )}
+            </div>
+          )
+        }
+      />
     </GameShell>
   );
 }

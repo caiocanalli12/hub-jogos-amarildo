@@ -95,6 +95,7 @@ export default function Forca() {
     <GameShell
       titulo="Forca"
       aoNovaPartida={proxima}
+      emAndamento={status === 'jogando' && estado.usadas.length > 0}
       status={<StatusBar mensagem={`Tema: ${TEMAS[tema].nome}`} tom="neutro" direita={`Erros: ${erros} de ${MAX_ERROS}`} />}
     >
       <div className={styles.jogo}>
@@ -131,13 +132,7 @@ export default function Forca() {
       <ResultOverlay
         resultado={mostrarFim && status !== 'jogando' ? (status === 'ganhou' ? 'vitoria' : 'derrota') : null}
         tituloPersonalizado={status === 'ganhou' ? 'Você acertou!' : `A palavra era: ${estado.palavra}`}
-        detalhe={
-          status === 'ganhou' ? (
-            <span className={styles.palavraFinal}>{estado.palavra}</span>
-          ) : (
-            'Não foi dessa vez! Bora a próxima?'
-          )
-        }
+        detalhe={status === 'ganhou' ? <span className={styles.palavraFinal}>{estado.palavra}</span> : 'Não foi dessa vez! Bora a próxima?'}
         textoJogarDeNovo="Próxima palavra"
         textoVoltar="Trocar tema"
         aoJogarDeNovo={proxima}

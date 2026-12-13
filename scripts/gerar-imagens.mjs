@@ -1,10 +1,10 @@
-// Script de uso único: gera public/img/pai.webp e os favicons a partir de public/img/pai.png.
+// Script de uso único: gera public/img/pai.webp e os favicons a partir de arte-original/pai.png.
 // O sharp NÃO é dependência do app. Para rodar de novo:
 //   npx -p sharp node scripts/gerar-imagens.mjs   (ou instale o sharp numa pasta temporária)
 import sharp from 'sharp';
 import fs from 'node:fs';
 
-const src = 'public/img/pai.png';
+const src = 'arte-original/pai.png';
 // Corta a área transparente de cima; a base (tronco cortado) continua na borda de baixo.
 const trimmed = await sharp(src).trim({ threshold: 1 }).toBuffer();
 let q = 82;

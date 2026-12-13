@@ -209,11 +209,11 @@
 
 .coberta {
   position: absolute;
-  top: -34px;
+  top: -46px;
   left: 50%;
   transform: translateX(-50%);
   z-index: 20;
-  min-height: 44px;
+  min-height: 56px;
   padding: 0 var(--esp-4);
   border: var(--borda);
   border-radius: var(--raio-pilula);
@@ -324,7 +324,7 @@
   background: var(--azul-royal);
 }
 .empate {
-  background: #9a9cb0;
+  background: var(--cinza-carta);
 }
 
 .vira {

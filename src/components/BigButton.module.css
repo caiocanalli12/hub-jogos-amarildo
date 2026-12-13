@@ -87,7 +87,7 @@
 /* Texto sobre laranja é SEMPRE marinho (contraste). */
 .destaque {
   --cor-fundo: var(--laranja);
-  --cor-fundo-hover: #f28c4d;
+  --cor-fundo-hover: var(--laranja-claro);
   --cor-texto: var(--marinho);
 }
 

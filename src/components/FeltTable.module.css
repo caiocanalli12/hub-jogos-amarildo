@@ -7,7 +7,7 @@
   padding: 16px;
   border-radius: 44px;
   background:
-    radial-gradient(120% 140% at 50% 0%, #2c2f7a 0%, var(--marinho) 60%),
+    radial-gradient(120% 140% at 50% 0%, var(--royal-noite) 0%, var(--marinho) 60%),
     var(--marinho);
   box-shadow:
     inset 0 2px 0 rgb(255 255 255 / 0.18),

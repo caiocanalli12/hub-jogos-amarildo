@@ -1,11 +1,11 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import confetti from 'canvas-confetti';
 import { GameShell } from '../../components/GameShell';
 import { BigButton } from '../../components/BigButton';
 import { StatusBar, type TomStatus } from '../../components/StatusBar';
 import { Modal } from '../../components/Modal';
+import { ResultOverlay } from '../../components/ResultOverlay';
 import { ConfirmDialog } from '../../components/ConfirmDialog';
 import { PlayingCard, type Naipe } from '../../components/PlayingCard';
 import bancoJson from '../../data/perguntas-show.json';
@@ -205,7 +205,6 @@ function festa(maxima: boolean) {
 /* ============================================================================ */
 
 export default function ShowDoMilhao() {
-  const navigate = useNavigate();
   const reduzir = useReducedMotion();
   const [estado, setEstado] = useState<Estado>(() => novoJogo(banco, usadasNaSessao));
   const [fase, setFase] = useState<Fase>('escolher');
@@ -323,7 +322,6 @@ export default function ShowDoMilhao() {
     limparTimers();
     setEstado(p);
     setMostrarFim(true);
-    if (p.fim && p.fim.premio > 0) festa(false);
   };
 
   /* ----------------------------- Ajudas ----------------------------- */
@@ -727,34 +725,25 @@ export default function ShowDoMilhao() {
       />
 
       {/* ----------- Fim de jogo ----------- */}
-      <Modal
-        aberto={mostrarFim && !!fim}
-        titulo={<span className={fim?.motivo === 'milhao' ? styles.tituloMilionario : undefined}>{tituloFim}</span>}
-        largura={820}
-        acoes={
-          <>
-            <BigButton variante="destaque" tamanho="grande" onClick={reiniciar} data-autofoco>
-              Jogar de novo
-            </BigButton>
-            <BigButton variante="primaria" tamanho="grande" onClick={() => navigate('/')}>
-              Voltar ao início
-            </BigButton>
-          </>
+      <ResultOverlay
+        resultado={mostrarFim && fim ? (fim.motivo !== 'errou' && premioFinal > 0 ? 'vitoria' : 'derrota') : null}
+        tituloPersonalizado={<span className={fim?.motivo === 'milhao' ? styles.tituloMilionario : undefined}>{tituloFim}</span>}
+        aoJogarDeNovo={reiniciar}
+        detalhe={
+          <div className={styles.fim}>
+            {quantidadeDeOuro(premioFinal) > 0 && <BarrasDeOuro quantidade={quantidadeDeOuro(premioFinal)} />}
+            <motion.strong
+              className={styles.premioFinal}
+              initial={reduzir ? false : { scale: 0.5, opacity: 0 }}
+              animate={{ scale: 1, opacity: 1 }}
+              transition={{ delay: 0.2, duration: 0.5, ease: [0.34, 1.56, 0.64, 1] }}
+            >
+              {formatarReais(premioFinal)}
+            </motion.strong>
+            <p className={styles.fraseFim}>{fraseFim}</p>
+          </div>
         }
-      >
-        <div className={styles.fim}>
-          {quantidadeDeOuro(premioFinal) > 0 && <BarrasDeOuro quantidade={quantidadeDeOuro(premioFinal)} />}
-          <motion.strong
-            className={styles.premioFinal}
-            initial={reduzir ? false : { scale: 0.5, opacity: 0 }}
-            animate={{ scale: 1, opacity: 1 }}
-            transition={{ delay: 0.2, duration: 0.5, ease: [0.34, 1.56, 0.64, 1] }}
-          >
-            {formatarReais(premioFinal)}
-          </motion.strong>
-          <p className={styles.fraseFim}>{fraseFim}</p>
-        </div>
-      </Modal>
+      />
     </GameShell>
   );
 }

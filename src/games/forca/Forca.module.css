@@ -174,11 +174,11 @@
 }
 
 .erro {
-  background: #c9ccd8;
-  color: #5d6088;
-  border-color: #6d7094;
+  background: var(--cinza-desativado);
+  color: var(--cinza-texto);
+  border-color: var(--cinza-borda);
   transform: translateY(3px);
-  box-shadow: 0 1px 0 #6d7094;
+  box-shadow: 0 1px 0 var(--cinza-borda);
 }
 
 /* Riscado nas letras erradas. */
@@ -190,7 +190,7 @@
   top: 50%;
   height: 4px;
   border-radius: 2px;
-  background: #5d6088;
+  background: var(--cinza-texto);
   transform: rotate(-24deg);
 }
 

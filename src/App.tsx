@@ -2,6 +2,7 @@ import { lazy, Suspense, useEffect, type ReactNode } from 'react';
 import { Route, Routes, useLocation } from 'react-router-dom';
 import { AnimatePresence, MotionConfig, motion } from 'motion/react';
 import { HubPage } from './hub/HubPage';
+import { NaoEncontrada } from './hub/NaoEncontrada';
 
 // Cada jogo é carregado sob demanda: o hub abre rápido.
 const importar = {
@@ -27,7 +28,8 @@ const CacaPalavras = lazy(importar.cacaPalavras);
 const QuebraCabeca = lazy(importar.quebraCabeca);
 const ShowDoMilhao = lazy(importar.showDoMilhao);
 const TopaOuNaoTopa = lazy(importar.topaOuNaoTopa);
-const Componentes = lazy(() => import('./dev/Componentes'));
+// Vitrine de componentes: só existe em desenvolvimento (fica fora do build de produção).
+const Componentes = import.meta.env.DEV ? lazy(() => import('./dev/Componentes')) : null;
 
 /** Depois que o hub já apareceu, baixa os jogos em segundo plano: o clique abre na hora. */
 function usePreCarregarJogos() {
@@ -39,13 +41,14 @@ function usePreCarregarJogos() {
   }, []);
 }
 
-/** Transição de página suave: fade + leve subida. */
+/** Transição de página suave: fade + zoom leve. */
 function Pagina({ children }: { children: ReactNode }) {
   return (
     <motion.div
-      initial={{ opacity: 0, y: 16 }}
-      animate={{ opacity: 1, y: 0 }}
-      exit={{ opacity: 0, y: -10 }}
+      // Zoom leve (para dentro) em vez de deslocar: nunca cria barra de rolagem na transição.
+      initial={{ opacity: 0, scale: 0.985 }}
+      animate={{ opacity: 1, scale: 1 }}
+      exit={{ opacity: 0, scale: 0.985 }}
       transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
     >
       {children}
@@ -77,8 +80,8 @@ export function App() {
               <Route path="/quebra-cabeca" element={<QuebraCabeca />} />
               <Route path="/show-do-milhao" element={<ShowDoMilhao />} />
               <Route path="/topa-ou-nao-topa" element={<TopaOuNaoTopa />} />
-              <Route path="/dev/componentes" element={<Componentes />} />
-              <Route path="*" element={<HubPage />} />
+              {Componentes && <Route path="/dev/componentes" element={<Componentes />} />}
+              <Route path="*" element={<NaoEncontrada />} />
             </Routes>
           </Pagina>
         </Suspense>

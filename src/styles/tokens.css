@@ -27,6 +27,35 @@
   --feltro-escuro: #1d6a93;
   --veu: rgb(20 22 74 / 0.62); /* fundo escurecido dos modais */
 
+  /* ---------- Tons de apoio para palco, peças e prêmios ---------- */
+  --branco: #ffffff;
+  --laranja-claro: #f28c4d; /* hover de botão laranja */
+  --laranja-suave: #f6a46c;
+  --pessego: #ffe9c9; /* hover claro em superfícies creme */
+  --pessego-forte: #ffd2b0; /* valores sobre fundo royal */
+  --ouro: #ffd166;
+  --ouro-claro: #ffe08a;
+  --azul-gelo: #e2ecff;
+  --azul-claro-forte: #9fbff2;
+  --royal-noite: #2c2f7a;
+  --royal-medio: #2b2f8f;
+  --marinho-claro: #2a2c6e;
+  --prata-claro: #f4f6fa;
+  --prata: #cfd5df;
+  --prata-medio: #b8bfcc;
+  --prata-escuro: #a9b1bf;
+  --prata-brilho: #d9dee7;
+  --cinza-desativado: #c9ccd8;
+  --cinza-borda: #6d7094;
+  --cinza-texto: #5d6088;
+  --cinza-carta: #9a9cb0;
+  --peca-clara-sombra: #d9cdb1;
+  --peca-clara-base: #a8986f;
+  --peca-escura-brilho: #4b4f9e;
+  --peca-escura: #1c1f63;
+  --peca-escura-fundo: #0c0d33;
+  --peca-escura-base: #07082a;
+
   /* ---------- Fontes ---------- */
   --fonte-titulo: 'Alfa Slab One', 'Rockwell', Georgia, serif;
   --fonte-texto: 'Nunito', system-ui, 'Segoe UI', sans-serif;

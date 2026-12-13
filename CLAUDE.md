@@ -30,7 +30,7 @@ Este arquivo é a fonte da verdade do projeto. Leia-o inteiro antes de qualquer 
 ```
 api/foto.ts                  → função serverless (Unsplash)
 public/img/pai.webp          → ilustração do Amarildo (otimizada)
-public/img/pai.png           → original (não usar direto na página: é pesado)
+arte-original/*.png          → originais das ilustrações (fora do site: são pesados)
 src/
   main.tsx, App.tsx          → rotas
   styles/tokens.css          → cores, fontes, espaçamentos, sombras

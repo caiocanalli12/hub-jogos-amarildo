@@ -157,7 +157,7 @@
       rgb(0 0 0 / 0.06) 6px 13px,
       rgb(255 255 255 / 0.03) 13px 22px
     ),
-    linear-gradient(145deg, #2b2f8f, #14164a 60%, #1c1c8a);
+    linear-gradient(145deg, var(--royal-medio), var(--marinho) 60%, var(--azul-royal-escuro));
   box-shadow:
     inset 0 0 0 3px rgb(192 214 250 / 0.35),
     inset 0 6px 14px rgb(255 255 255 / 0.12),
@@ -184,7 +184,7 @@
 }
 
 .claraCasa {
-  background: #f7f1e3;
+  background: var(--creme);
 }
 
 .escuraCasa {
@@ -282,17 +282,17 @@
 }
 
 .clara {
-  background: radial-gradient(circle at 35% 30%, #ffffff, #f7f1e3 45%, #d9cdb1 100%);
+  background: radial-gradient(circle at 35% 30%, var(--branco), var(--creme) 45%, var(--peca-clara-sombra) 100%);
   box-shadow:
-    0 4px 0 #a8986f,
+    0 4px 0 var(--peca-clara-base),
     0 6px 10px rgb(20 22 74 / 0.45);
 }
 
 .escura {
-  background: radial-gradient(circle at 35% 30%, #4b4f9e, #1c1f63 50%, #0c0d33 100%);
-  border-color: #c0d6fa;
+  background: radial-gradient(circle at 35% 30%, var(--peca-escura-brilho), var(--peca-escura) 50%, var(--peca-escura-fundo) 100%);
+  border-color: var(--azul-claro);
   box-shadow:
-    0 4px 0 #07082a,
+    0 4px 0 var(--peca-escura-base),
     0 6px 10px rgb(0 0 0 / 0.5);
 }
 
